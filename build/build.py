@@ -232,7 +232,7 @@ def main():
     total = sum(len(i["articles"]) for i in items)
 
     front = f"""<div class="cover">
-<p class="strap">The magazine of rock, at the Internet Archive</p>
+<p class="strap">The original magazine of rock, at the Internet Archive</p>
 <h1 class="nameplate">Crawdaddy <span>Explorer</span></h1>
 <p class="dek">{E(DESC)}</p>
 <p class="counts">{plural(len(full), "full issue")} · {plural(len(items) - len(full), "excerpt")} · {plural(total, "article")}</p>
