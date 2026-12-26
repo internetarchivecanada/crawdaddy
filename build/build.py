@@ -29,12 +29,6 @@ MONTHS = ["", "January", "February", "March", "April", "May", "June", "July", "A
           "October", "November", "December"]
 CATEGORIES = ["Features", "Interviews", "Music", "Record Reviews", "Film & TV", "Books", "Politics",
               "Humor & Comics", "Columns", "Letters", "News & Gossip", "Other"]
-STOP = set("""the and for that with this are was were from have has had not but they their them its his her
-she him you your our out all one can will would could should what when who which there been being more
-than then into over also some such only other about after before because between through during where
-these those how any may might must very just like even most much many well here each""".split())
-
-
 def E(s):
     return html.escape(str(s), quote=True)
 
@@ -215,7 +209,7 @@ def search_data(items):
             file = int(path.suffixes[-2][1:])
             parts = re.split(r"=== LEAF (\d+) ===", path.read_text())
             for leaf, text in zip(parts[1::2], parts[2::2]):
-                words = sorted({w for w in re.findall(r"[a-z][a-z']{2,}", text.lower()) if w not in STOP})
+                words = sorted(set(re.findall(r"[a-z0-9']+", text.lower())))
                 if words:
                     pages.append([i["label"], int(leaf), scan_url(i, int(leaf), file), " ".join(words)])
     return {"articles": articles, "pages": pages}
