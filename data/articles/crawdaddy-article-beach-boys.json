@@ -1,0 +1,65 @@
+{
+ "item": "crawdaddy-article-beach-boys",
+ "label_date": "June 1976",
+ "kind": "excerpt",
+ "cover": "",
+ "about": "Part 1 of a Brian Wilson and Beach Boys profile, followed by two 1977 record-review pages on the album The Beach Boys Love You.",
+ "note": "Pages from two issues, no cover. Leaves 0-9 are from June 1976 (folios 34-42; leaf 0 is a full-page photo); the profile's headline and byline are not in the scan, and Part 2 is not included. Leaves 10-11 are from May 1977 (folios 64 and 63, scanned in that order). label_date is that of the main feature, from the page folios.",
+ "articles": [
+  {
+   "title": "Brian Wilson and the Beach Boys, Part 1 (headline not in scan)",
+   "authors": [],
+   "department": "",
+   "category": "Features",
+   "leaf": 1,
+   "topics": [
+    "The Beach Boys",
+    "Brian Wilson"
+   ],
+   "people": [
+    "Brian Wilson",
+    "The Beach Boys",
+    "Dennis Wilson",
+    "Mike Love"
+   ],
+   "summary": "A long visit to Brother Studio traces Brian Wilson's career, seclusion and tentative return to leading the band."
+  },
+  {
+   "title": "Beach Men: We Can Go Our Own Way",
+   "authors": [
+    "Timothy White"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 10,
+   "topics": [
+    "The Beach Boys",
+    "Brian Wilson"
+   ],
+   "people": [
+    "The Beach Boys",
+    "Brian Wilson"
+   ],
+   "summary": "White reviews The Beach Boys Love You and reports on Wilson's state and his break with therapist Eugene Landy (May 1977 issue)."
+  },
+  {
+   "title": "I'm a Pooper, Not a Buzzer",
+   "authors": [
+    "Brian Wilson"
+   ],
+   "department": "Records",
+   "category": "Music",
+   "leaf": 11,
+   "topics": [
+    "The Beach Boys",
+    "Songwriting"
+   ],
+   "people": [
+    "Brian Wilson",
+    "The Beach Boys"
+   ],
+   "summary": "Wilson comments in his own words on the new album and several of its songs (May 1977 issue)."
+  }
+ ],
+ "masthead": []
+}

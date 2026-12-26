@@ -1,0 +1,31 @@
+{
+ "item": "jimi-hendrix-crawdaddy-magazine-may-1968",
+ "label_date": "May 1968",
+ "kind": "excerpt",
+ "cover": "Byrds",
+ "about": "The cover and a piece on Jimi Hendrix and live performance built around an interview with him.",
+ "note": "Excerpt only: cover plus the Hendrix article (one folio, 25, is visible). The cover prints \"May\" with no visible year; 1968 matches the item title and the text, which treats Axis: Bold as Love as the new album. The cover belongs to a Byrds story that is not included. Leaf 6 is a full-page photo.",
+ "articles": [
+  {
+   "title": "Jimi Hendrix and Live Things",
+   "authors": [
+    "Michael Rosenbaum"
+   ],
+   "department": "",
+   "category": "Interviews",
+   "leaf": 1,
+   "topics": [
+    "Jimi Hendrix",
+    "Live Performance",
+    "Songwriting"
+   ],
+   "people": [
+    "Jimi Hendrix",
+    "Mitch Mitchell",
+    "Noel Redding"
+   ],
+   "summary": "Rosenbaum weighs stage acts against studio craft and talks with Hendrix about playing live, lyrics and Axis: Bold as Love."
+  }
+ ],
+ "masthead": []
+}

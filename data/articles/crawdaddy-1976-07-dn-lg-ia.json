@@ -1,0 +1,564 @@
+{
+ "item": "crawdaddy-1976-07-dn-lg-ia",
+ "label_date": "July 1976",
+ "kind": "issue",
+ "cover": "Paul Newman and Robert Altman Ride Roughshod Over the Wild West in \"Buffalo Bill\"",
+ "about": "The July 1976 issue, with features on Robert Altman's Buffalo Bill film, part two of a Brian Wilson profile and interview, and three pieces by William Burroughs. It also has music news, columns, the Crawdoodah Gazette and record reviews led by reggae.",
+ "note": "",
+ "articles": [
+  {
+   "title": "Editorial",
+   "authors": [
+    "Peter Knobler"
+   ],
+   "department": "Editorial",
+   "category": "Columns",
+   "leaf": 4,
+   "topics": [
+    "Rock History",
+    "Record Industry"
+   ],
+   "people": [],
+   "summary": "The editor worries that rock and roll is losing its sense of history as a flood of records dulls listeners' and critics' passion."
+  },
+  {
+   "title": "Abbie Drops a Line",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 5,
+   "topics": [
+    "Reader Mail"
+   ],
+   "people": [
+    "Abbie Hoffman",
+    "B. Traven",
+    "Jim Morrison"
+   ],
+   "summary": "Readers, including the fugitive Abbie Hoffman, respond to recent pieces on B. Traven, Jim Morrison, the SLA and other subjects."
+  },
+  {
+   "title": "The Naked Emperor",
+   "authors": [
+    "Paul Krassner"
+   ],
+   "department": "The Naked Emperor",
+   "category": "Columns",
+   "leaf": 11,
+   "topics": [
+    "Phil Ochs",
+    "Counterculture"
+   ],
+   "people": [
+    "Phil Ochs",
+    "Joe Pyne",
+    "Jerry Rubin"
+   ],
+   "summary": "Krassner writes a letter to the late Phil Ochs, recalling their friendship, a hostile Joe Pyne television interview and the day he learned of the singer's suicide."
+  },
+  {
+   "title": "Audio/Video Will Save Art in America!",
+   "authors": [
+    "W. Arkin Kanner"
+   ],
+   "department": "AudiOhm",
+   "category": "Columns",
+   "leaf": 13,
+   "topics": [
+    "Audio Equipment",
+    "Video Technology"
+   ],
+   "people": [
+    "Bernie Mitchell"
+   ],
+   "summary": "U.S. Pioneer president Bernie Mitchell discusses the spread of hi-fi, Fair Trade laws and his prediction that audio and video will merge."
+  },
+  {
+   "title": "Orleans' Conceptual Vision: Living in a Musical Dream World",
+   "authors": [
+    "Timothy White"
+   ],
+   "department": "Crossroads",
+   "category": "Music",
+   "leaf": 17,
+   "topics": [
+    "Rock Music",
+    "Concept Albums"
+   ],
+   "people": [
+    "Orleans",
+    "Johanna Hall",
+    "John Hall"
+   ],
+   "summary": "Lyricist Johanna Hall explains how Orleans built its new album, Waking and Dreaming, around a single concept."
+  },
+  {
+   "title": "The Ice Cream Man Cometh",
+   "authors": [
+    "John Swenson"
+   ],
+   "department": "Crossroads",
+   "category": "Music",
+   "leaf": 23,
+   "topics": [
+    "Latin Rock",
+    "Touring",
+    "Spirituality"
+   ],
+   "people": [
+    "Santana",
+    "Carlos Santana",
+    "Sri Chinmoy"
+   ],
+   "summary": "On tour with Santana, the piece looks at Carlos Santana's devotion to Sri Chinmoy, the new lineup and the album Amigos."
+  },
+  {
+   "title": "America: Stars and Tripe Forever",
+   "authors": [
+    "Jim Trombetta"
+   ],
+   "department": "Crossroads",
+   "category": "Music",
+   "leaf": 27,
+   "topics": [
+    "Soft Rock"
+   ],
+   "people": [
+    "America",
+    "Gerry Beckley",
+    "Dewey Bunnell"
+   ],
+   "summary": "Members of America talk about their album Hideaway, their middle-of-the-road approach and growing up in England."
+  },
+  {
+   "title": "Side Streets",
+   "authors": [],
+   "department": "Crossroads",
+   "category": "News & Gossip",
+   "leaf": 27,
+   "topics": [
+    "Music News"
+   ],
+   "people": [
+    "The Rolling Stones",
+    "Phil Spector",
+    "The Tubes"
+   ],
+   "summary": "Short items on the music and entertainment business, from a Rolling Stones documentary to a ban on the Tubes."
+  },
+  {
+   "title": "Dion: Let Me Call You \"Streetheart\"?",
+   "authors": [
+    "Mitch Glazer"
+   ],
+   "department": "Crossroads",
+   "category": "Music",
+   "leaf": 30,
+   "topics": [
+    "Comebacks",
+    "Doo-Wop"
+   ],
+   "people": [
+    "Dion",
+    "Phil Spector",
+    "Steve Barri"
+   ],
+   "summary": "Dion describes regaining his confidence and recording his new album Streetheart."
+  },
+  {
+   "title": "Works in Progress",
+   "authors": [],
+   "department": "Crossroads",
+   "category": "News & Gossip",
+   "leaf": 30,
+   "topics": [
+    "Recording Sessions"
+   ],
+   "people": [],
+   "summary": "Brief notes on which musicians are currently recording and with whom."
+  },
+  {
+   "title": "Papoon's Progress: Let's Go Fission!",
+   "authors": [
+    "The Firesign Theatre"
+   ],
+   "department": "Campoon '76",
+   "category": "Humor & Comics",
+   "leaf": 32,
+   "topics": [
+    "Satire",
+    "Nuclear Power",
+    "1976 Election"
+   ],
+   "people": [
+    "George Papoon"
+   ],
+   "summary": "The Firesign Theatre's mock presidential campaign takes on nuclear energy, introduces a vampire running mate and lays out joke platforms."
+  },
+  {
+   "title": "Visions of Cody",
+   "authors": [
+    "Jim Trombetta"
+   ],
+   "department": "Features",
+   "category": "Film & TV",
+   "leaf": 35,
+   "topics": [
+    "Robert Altman",
+    "Westerns",
+    "Filmmaking"
+   ],
+   "people": [
+    "Robert Altman",
+    "Paul Newman",
+    "Buffalo Bill Cody",
+    "Frank Kaquitts",
+    "Geraldine Chaplin",
+    "Pat McCormick"
+   ],
+   "summary": "A report from the Alberta set of Robert Altman's Buffalo Bill and the Indians, covering the director's methods, the cast and the Stoney band."
+  },
+  {
+   "title": "Still Waters Run Deep, Part Two: A Child Is Father to the Band, the Return of Brian Wilson",
+   "authors": [
+    "Timothy White"
+   ],
+   "department": "Features",
+   "category": "Interviews",
+   "leaf": 43,
+   "topics": [
+    "The Beach Boys",
+    "Smile",
+    "Record Production"
+   ],
+   "people": [
+    "Brian Wilson",
+    "Marilyn Wilson",
+    "Carl Wilson",
+    "Van Dyke Parks",
+    "Stan Love"
+   ],
+   "summary": "An at-home interview with Brian Wilson about Smile, his childhood and his current state, with accounts from family, friends and label staff."
+  },
+  {
+   "title": "Edible Corpses, Killer Drugs and the Psychic CIA",
+   "authors": [
+    "William Burroughs"
+   ],
+   "department": "Features",
+   "category": "Features",
+   "leaf": 56,
+   "topics": [
+    "Ecology",
+    "Drugs",
+    "CIA"
+   ],
+   "people": [],
+   "summary": "Three dark visions, partly satirical fiction: recycling sewage and corpses as fertilizer, a super painkiller, and psychic warfare research."
+  },
+  {
+   "title": "Jack Ford's Dead Meat",
+   "authors": [
+    "Bruce Margolius"
+   ],
+   "department": "Crawdoodah Gazette",
+   "category": "Politics",
+   "leaf": 60,
+   "topics": [
+    "Marijuana",
+    "Presidential Family"
+   ],
+   "people": [
+    "Jack Ford"
+   ],
+   "summary": "A look at President Ford's son's student life in Logan, Utah, the parties at his fraternity-like house and allegations about drug use."
+  },
+  {
+   "title": "JFK Case: The Plot Thickens",
+   "authors": [
+    "Assassination Information Bureau"
+   ],
+   "department": "Crawdoodah Gazette",
+   "category": "Politics",
+   "leaf": 62,
+   "topics": [
+    "JFK Assassination",
+    "FBI"
+   ],
+   "people": [
+    "Joseph Adams Milteer",
+    "William Somersett",
+    "John F. Kennedy"
+   ],
+   "summary": "The piece reviews a taped 1963 threat against President Kennedy by Joseph Milteer and other warnings that authorities did not pursue."
+  },
+  {
+   "title": "Chatty Patty's Next Move",
+   "authors": [
+    "William M. Kunstler"
+   ],
+   "department": "Crawdoodah Gazette",
+   "category": "Politics",
+   "leaf": 63,
+   "topics": [
+    "Patty Hearst",
+    "Law"
+   ],
+   "people": [
+    "Patricia Hearst"
+   ],
+   "summary": "Kunstler argues that Patricia Hearst's defense was self-serving and that she is likely to implicate others to win leniency."
+  },
+  {
+   "title": "Albert Presses Suit",
+   "authors": [],
+   "department": "Crawdoodah Gazette",
+   "category": "News & Gossip",
+   "leaf": 63,
+   "topics": [
+    "Surveillance",
+    "CIA",
+    "FBI"
+   ],
+   "people": [
+    "Stew Albert",
+    "Judy Gumbo",
+    "William Kunstler",
+    "Margaret Ratner"
+   ],
+   "summary": "Stew Albert, Judy Gumbo and their lawyers are suing government agencies after finding a bug on their car."
+  },
+  {
+   "title": "Crawdoodah Gazette news shorts",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "Crawdoodah Gazette",
+   "category": "News & Gossip",
+   "leaf": 64,
+   "topics": [
+    "Odd News"
+   ],
+   "people": [],
+   "summary": "Offbeat short items, including wire-service reports, ranging from hiccup research to official bomb shelters."
+  },
+  {
+   "title": "Natty Dreadrock",
+   "authors": [
+    "Tim White"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 66,
+   "topics": [
+    "Reggae"
+   ],
+   "people": [
+    "Bob Marley",
+    "Toots and the Maytals",
+    "Aston Barrett",
+    "Big Youth",
+    "U Roy"
+   ],
+   "summary": "A long review of Rastaman Vibration and Reggae Got Soul, with shorter notes on other new reggae releases."
+  },
+  {
+   "title": "Meat-Eaters' Revenge",
+   "authors": [
+    "Bruce Malamut"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 73,
+   "topics": [
+    "Hard Rock"
+   ],
+   "people": [
+    "Led Zeppelin",
+    "Jimmy Page",
+    "Robert Plant"
+   ],
+   "summary": "A review of Led Zeppelin's Presence that praises Jimmy Page as producer and guitarist while faulting the band's live work."
+  },
+  {
+   "title": "Three Bass Hit",
+   "authors": [
+    "Jon Pareles"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 75,
+   "topics": [
+    "Jazz Fusion"
+   ],
+   "people": [
+    "Weather Report",
+    "Alphonso Johnson",
+    "Miroslav Vitous",
+    "Jaco Pastorius"
+   ],
+   "summary": "A review of Weather Report's Black Market and solo albums by three of the group's past and present bassists."
+  },
+  {
+   "title": "Joe's Woes",
+   "authors": [
+    "Mitchell Glazer"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 76,
+   "topics": [
+    "Rock Music",
+    "Soul"
+   ],
+   "people": [
+    "Joe Cocker",
+    "Cornell Dupree"
+   ],
+   "summary": "A review of Joe Cocker's Stingray that finds his singing and band strong despite the label's pitying presentation."
+  },
+  {
+   "title": "Crazy Eyes' Good-Bye",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 77,
+   "topics": [
+    "Country Rock"
+   ],
+   "people": [
+    "Gram Parsons",
+    "The Flying Burrito Brothers",
+    "Emmylou Harris"
+   ],
+   "summary": "A personal remembrance of Gram Parsons and a review of the posthumous album Sleepless Nights."
+  },
+  {
+   "title": "Capsule Reviews",
+   "authors": [
+    "Bob Grossweiner",
+    "Bruce Malamut",
+    "Mitchell Glazer",
+    "John Storm Roberts",
+    "Charles M. Young",
+    "Janis Cercone",
+    "Mike Rogers",
+    "Arthur Messier",
+    "Bob Sarlin",
+    "Alan Goodman"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 79,
+   "topics": [
+    "New Albums"
+   ],
+   "people": [
+    "Martha Velez",
+    "Doobie Brothers",
+    "The Tubes",
+    "Steve Goodman",
+    "R. Crumb",
+    "Taj Mahal"
+   ],
+   "summary": "Short reviews of new and reissued albums across rock, reggae, folk, blues and jazz."
+  },
+  {
+   "title": "Fossil Rock",
+   "authors": [
+    "Ed Naha"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 85,
+   "topics": [
+    "Hard Rock"
+   ],
+   "people": [
+    "Bob Seger",
+    "Status Quo",
+    "Thin Lizzy",
+    "Steve Marriott",
+    "Earl Slick",
+    "Gary Wright"
+   ],
+   "summary": "A lament for 1960s hard rock that reviews six new albums in that vein."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Peter Knobler",
+   "role": "Editor"
+  },
+  {
+   "name": "Lynn J. Hollyn",
+   "role": "Art Director"
+  },
+  {
+   "name": "Greg Mitchell",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Timothy White",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Mitchell Glazer",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Jim Trombetta",
+   "role": "West Coast Editor"
+  },
+  {
+   "name": "Ariel Peeri",
+   "role": "Associate Art Director"
+  },
+  {
+   "name": "Douglas M. Coffin",
+   "role": "Contributing Art Director"
+  },
+  {
+   "name": "Barbara Charone",
+   "role": "London Correspondent"
+  },
+  {
+   "name": "Abbie Hoffman",
+   "role": "Travel Editor"
+  },
+  {
+   "name": "Jonathan Banner",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Jeffrey Roberts",
+   "role": "Sales Director"
+  },
+  {
+   "name": "Bill Cooley",
+   "role": "Advertising Manager"
+  },
+  {
+   "name": "Annette Monaco",
+   "role": "Advertising Coordinator"
+  },
+  {
+   "name": "S. O. \"Shap\" Shapiro",
+   "role": "Circulation Consultant"
+  },
+  {
+   "name": "Susan Beth Cohen",
+   "role": "Public Relations"
+  },
+  {
+   "name": "Nancy Sloan",
+   "role": "Subscription Manager"
+  },
+  {
+   "name": "Alf Knobler",
+   "role": "President/Publisher"
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+ "item": "john-lennon-interview-crawdaddy_1974-03",
+ "label_date": "March 1974",
+ "kind": "excerpt",
+ "cover": "John Lennon: 'Our Year is '74'",
+ "about": "The cover and the complete-looking text of a John Lennon interview done in Los Angeles.",
+ "note": "Excerpt only: 10 images (cover, article pages 47-50 and 52-54, two photo pages); they look like screenshots of a social-media post. Page 51 is absent but the text runs on from 50 to 52. No OCR. The uploader dates the interview to 15 November 1973.",
+ "articles": [
+  {
+   "title": "Sometime in L.A.: Lennon Plays It As It Lays",
+   "authors": [
+    "Patrick Snyder-Scumpy",
+    "Jack Breschard"
+   ],
+   "department": "",
+   "category": "Interviews",
+   "leaf": 1,
+   "topics": [
+    "John Lennon",
+    "The Beatles",
+    "Mind Games"
+   ],
+   "people": [
+    "John Lennon",
+    "Paul McCartney",
+    "Yoko Ono",
+    "Ringo Starr"
+   ],
+   "summary": "Lennon talks about Mind Games, recording rock and roll oldies with Phil Spector, his immigration fight, Paul McCartney and a possible Beatles reunion."
+  }
+ ],
+ "masthead": []
+}

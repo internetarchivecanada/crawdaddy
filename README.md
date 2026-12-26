@@ -1,0 +1,41 @@
+# Crawdaddy Explorer
+
+## What it does
+
+Read and search *Crawdaddy*, the American rock and roll magazine, from the issues and articles scanned at the
+[Internet Archive](https://archive.org/). Browse by issue, topic, writer and person covered.
+
+Live: <https://internetarchivecanada.github.io/crawdaddy/> (GitHub Pages; "serverless").
+Tile: Wayback Machine Labs, <https://wayback-labs.sf.archive.org/>.
+
+It holds 3 full issues and 7 excerpts, not a complete run. The microfilm collection
+[`pub_feature`](https://archive.org/details/pub_feature) had no publicly visible issues in December 2026.
+
+## How it was built
+
+```sh
+python3 build/harvest.py   # archive.org: page text into raw/, covers
+python3 build/build.py     # data/ + raw/ -> docs/ (the published site)
+```
+
+- `data/items.json`: the archive.org items used.
+- `data/articles/<item>.json`: the articles, people, topics and summaries. **Claude, an AI model, compiled these
+  by reading the OCR text and page images in December 2026.** They can contain mistakes; correct them here and rebuild.
+- `data/aliases.tsv`: variant spelling of a name, tab, the name to use.
+- `docs/data/search.json`: which words appear on which page. The magazine's text is not copied into this
+  repository (`raw/` is ignored).
+
+**Design.** After the 1970s covers: a tall yellow nameplate on dark red, condensed cover lines and a heavy rule.
+Drawn in CSS with fonts on the reader's device; no artwork from the magazine other than the cover scans.
+
+Python standard library only; plain HTML, CSS and JavaScript, no server, no third-party scripts.
+Pages are published from `main`, folder `/docs`. The design follows
+[nuclear-times](https://github.com/internetarchivecanada/nuclear-times).
+
+Built by Claude (Anthropic), working in Claude Code at the direction of Mark Graham (Internet Archive).
+
+## Run it on your Mac
+
+```sh
+python3 -m http.server -d docs 8766
+```

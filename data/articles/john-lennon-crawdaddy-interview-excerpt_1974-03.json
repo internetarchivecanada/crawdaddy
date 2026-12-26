@@ -1,0 +1,27 @@
+{
+ "item": "john-lennon-crawdaddy-interview-excerpt_1974-03",
+ "label_date": "March 1974",
+ "kind": "excerpt",
+ "cover": "",
+ "about": "A single clipping: one pull quote from John Lennon about Paul McCartney.",
+ "note": "One image, no OCR, no printed date or folio. Dated because the same pull quote appears on page 50 of the March 1974 interview (item john-lennon-interview-crawdaddy_1974-03).",
+ "articles": [
+  {
+   "title": "Pull quote from the Lennon interview \"Lennon Plays It As It Lays\"",
+   "authors": [],
+   "department": "",
+   "category": "Interviews",
+   "leaf": 0,
+   "topics": [
+    "John Lennon",
+    "The Beatles"
+   ],
+   "people": [
+    "John Lennon",
+    "Paul McCartney"
+   ],
+   "summary": "Lennon says that he may criticise McCartney but will not let outsiders do so."
+  }
+ ],
+ "masthead": []
+}

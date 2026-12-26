@@ -1,0 +1,31 @@
+{
+ "item": "crawdaddy-magazine-january-1975",
+ "label_date": "January 1975",
+ "kind": "excerpt",
+ "cover": "Who Killed Jimi Hendrix?",
+ "about": "The cover and John Swenson's investigation into Jimi Hendrix's final days, money and management.",
+ "note": "Excerpt only: cover, a full-page photo and pages 39-45. Other cover lines (Joseph Heller excerpt, Robert Hunter, Tangerine Bowl, Labelle) are not included.",
+ "articles": [
+  {
+   "title": "The Last Days of Jimi Hendrix",
+   "authors": [
+    "John Swenson"
+   ],
+   "department": "",
+   "category": "Features",
+   "leaf": 2,
+   "topics": [
+    "Jimi Hendrix",
+    "Music Business"
+   ],
+   "people": [
+    "Jimi Hendrix",
+    "Alan Douglas",
+    "Michael Jeffery",
+    "Monika Dannemann"
+   ],
+   "summary": "Swenson examines Hendrix's death, the handling of his money and tapes, and the unanswered questions about his management."
+  }
+ ],
+ "masthead": []
+}

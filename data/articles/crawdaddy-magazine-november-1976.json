@@ -1,0 +1,791 @@
+{
+ "item": "crawdaddy-magazine-november-1976",
+ "label_date": "December 1976",
+ "kind": "issue",
+ "cover": "OH CAPTAIN, MY CAPTAIN! INSIDE THE NEW \"STAR TREK\"",
+ "about": "A full issue led by the stalled Star Trek film, with an excerpt on John Lennon leaving the Beatles, a report from Haiti, an editorial on FBI bugging, short music and TV pieces, and record reviews.",
+ "note": "The archive.org item title says November 1976, but the printed cover and page folios read December 1976.",
+ "articles": [
+  {
+   "title": "Editorial",
+   "authors": [
+    "Peter Knobler"
+   ],
+   "department": "Editorial",
+   "category": "Politics",
+   "leaf": 4,
+   "topics": [
+    "FBI",
+    "Surveillance"
+   ],
+   "people": [
+    "Stew Albert",
+    "Judy Gumbo",
+    "Clarence Kelley"
+   ],
+   "summary": "The editor reports that the FBI, facing a lawsuit by Crawdaddy contributors, has admitted bugging Stew Albert and Judy Gumbo's home as recently as 1974."
+  },
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 5,
+   "topics": [
+    "The Runaways",
+    "Gram Parsons",
+    "Rosenberg Case"
+   ],
+   "people": [
+    "Gram Parsons",
+    "Roy M. Cohn",
+    "William Kunstler"
+   ],
+   "summary": "Readers argue over the Runaways and Gram Parsons stories, Roy Cohn attacks William Kunstler's Rosenberg article and Kunstler replies, and one reader praises the Carly Simon interview."
+  },
+  {
+   "title": "The Naked Emperor",
+   "authors": [
+    "Paul Krassner"
+   ],
+   "department": "The Naked Emperor",
+   "category": "Columns",
+   "leaf": 13,
+   "topics": [
+    "Phone Phreaking",
+    "FBI"
+   ],
+   "people": [
+    "John Draper"
+   ],
+   "summary": "Krassner relates how phone phreak Captain Crunch says he was entrapped and then traded technical briefings to FBI agents for a shorter sentence."
+  },
+  {
+   "title": "The Shootist",
+   "authors": [
+    "Sarah Adams"
+   ],
+   "department": "The Shootist",
+   "category": "Columns",
+   "leaf": 15,
+   "topics": [
+    "Photography"
+   ],
+   "people": [],
+   "summary": "A camera column on the trend toward compact single-lens reflex bodies, motor winders, zoom lenses and built-in flash."
+  },
+  {
+   "title": "Snow Storm in California: Phoebe Unwraps New Melodies",
+   "authors": [
+    "John Mankiewicz"
+   ],
+   "department": "Crossroads",
+   "category": "Music",
+   "leaf": 17,
+   "topics": [
+    "Singer-Songwriters"
+   ],
+   "people": [
+    "Phoebe Snow",
+    "Phil Kearns"
+   ],
+   "summary": "A visit with Phoebe Snow at her new Hollywood home, where she talks about motherhood, parapsychology and songs for her next album."
+  },
+  {
+   "title": "The Last Remains: Is Barry's Band Still Boston's Best Ever?",
+   "authors": [
+    "Jon Pareles"
+   ],
+   "department": "Crossroads",
+   "category": "Music",
+   "leaf": 19,
+   "topics": [
+    "Boston Rock",
+    "Band Reunions"
+   ],
+   "people": [
+    "Barry Tashian",
+    "The Remains"
+   ],
+   "summary": "Barry Tashian reunites the Remains, a 1960s Boston band that once toured with the Beatles."
+  },
+  {
+   "title": "Martin Mull, Martin Mull: If You Can't Beat 'Em, Beat Someone Else",
+   "authors": [
+    "Timothy White"
+   ],
+   "department": "Crossroads: Soaprock",
+   "category": "Film & TV",
+   "leaf": 21,
+   "topics": [
+    "Television",
+    "Comedy"
+   ],
+   "people": [
+    "Martin Mull"
+   ],
+   "summary": "Mull discusses joining Mary Hartman, Mary Hartman as Garth Gimble, his NBC deal and his next record."
+  },
+  {
+   "title": "Mary Kay: If C&W Comes Knockin'...",
+   "authors": [
+    "Judson Klinger"
+   ],
+   "department": "Crossroads: Soaprock",
+   "category": "Film & TV",
+   "leaf": 21,
+   "topics": [
+    "Television",
+    "Country Music"
+   ],
+   "people": [
+    "Mary Kay Place"
+   ],
+   "summary": "Mary Kay Place talks about turning her Loretta Haggers role on Mary Hartman into a country album and about her writing and film work."
+  },
+  {
+   "title": "Skatebored!",
+   "authors": [],
+   "department": "Crossroads",
+   "category": "News & Gossip",
+   "leaf": 25,
+   "topics": [
+    "Record Industry",
+    "Skateboarding"
+   ],
+   "people": [
+    "Dean Torrence"
+   ],
+   "summary": "Dean Torrence's letter to radio stations complains that United Artists will not back an updated version of Sidewalk Surfin'."
+  },
+  {
+   "title": "Works in Progress",
+   "authors": [],
+   "department": "Crossroads",
+   "category": "News & Gossip",
+   "leaf": 25,
+   "topics": [
+    "Recording Studios"
+   ],
+   "people": [],
+   "summary": "Short items on who is recording or producing albums, from Emmylou Harris to Santana."
+  },
+  {
+   "title": "Craw's Daddies Trounce E Street Kings 15-13, 8-3",
+   "authors": [],
+   "department": "Crossroads",
+   "category": "News & Gossip",
+   "leaf": 25,
+   "topics": [
+    "Softball"
+   ],
+   "people": [
+    "Bruce Springsteen",
+    "Peter Knobler"
+   ],
+   "summary": "A mock sports report on the Crawdaddy staff beating Bruce Springsteen's E Street team in a softball doubleheader."
+  },
+  {
+   "title": "Natalie Cole's Sophisticated Soul: Always Smilin', Always Sweet, and Don't Say It's R&B",
+   "authors": [
+    "Jay Grossman"
+   ],
+   "department": "Crossroads",
+   "category": "Music",
+   "leaf": 27,
+   "topics": [
+    "Soul",
+    "Songwriting"
+   ],
+   "people": [
+    "Natalie Cole"
+   ],
+   "summary": "Natalie Cole discusses her move into songwriting, her producers and living with her father's legacy."
+  },
+  {
+   "title": "Sidestreets",
+   "authors": [],
+   "department": "Crossroads",
+   "category": "News & Gossip",
+   "leaf": 27,
+   "topics": [
+    "Music Industry"
+   ],
+   "people": [],
+   "summary": "Brief gossip on musicians and actors, including Eric Carmen, John Travolta, Al Kooper and a Swedish court ruling on Jimi Hendrix's son."
+  },
+  {
+   "title": "Campoon '76: Food for Thought / Papoon Wins Again",
+   "authors": [
+    "The Firesign Theatre"
+   ],
+   "department": "Campoon '76",
+   "category": "Humor & Comics",
+   "leaf": 29,
+   "topics": [
+    "Elections",
+    "Satire"
+   ],
+   "people": [
+    "The Firesign Theatre"
+   ],
+   "summary": "The Firesign Theatre offers a mock Bicentennial campaign dinner menu and announces George Papoon's election victory."
+  },
+  {
+   "title": "The Day John Lennon Stopped Believing in Beatles",
+   "authors": [
+    "Anthony Fawcett"
+   ],
+   "department": "Features",
+   "category": "Features",
+   "leaf": 31,
+   "topics": [
+    "The Beatles"
+   ],
+   "people": [
+    "John Lennon",
+    "Paul McCartney",
+    "Yoko Ono",
+    "George Harrison"
+   ],
+   "summary": "Lennon's former personal assistant, in a book excerpt, recounts the quarrels over songs, the Toronto festival appearance and Lennon's decision to leave the band."
+  },
+  {
+   "title": "Fallen Arches & Faded Dreams",
+   "authors": [],
+   "department": "Features",
+   "category": "Features",
+   "leaf": 36,
+   "topics": [
+    "Ghost Towns",
+    "Photography",
+    "Urban Decay"
+   ],
+   "people": [],
+   "summary": "A photo essay on decaying places in New York City, Atlantic City, Corbett, New York, and Silver Plume, Colorado."
+  },
+  {
+   "title": "Free Enterprise! Can Star Trek Be Put Back Together?",
+   "authors": [
+    "Ed Naha"
+   ],
+   "department": "Features",
+   "category": "Film & TV",
+   "leaf": 42,
+   "topics": [
+    "Star Trek",
+    "Science Fiction"
+   ],
+   "people": [
+    "Gene Roddenberry",
+    "William Shatner",
+    "Leonard Nimoy",
+    "Walter Koenig",
+    "Harlan Ellison"
+   ],
+   "summary": "A report on the stalled Star Trek feature film, its script troubles, cast disputes, merchandise and fan conventions."
+  },
+  {
+   "title": "Trek Record",
+   "authors": [
+    "E.N."
+   ],
+   "department": "Features",
+   "category": "Film & TV",
+   "leaf": 48,
+   "topics": [
+    "Star Trek",
+    "Spoken Word"
+   ],
+   "people": [
+    "Gene Roddenberry"
+   ],
+   "summary": "A sidebar by the album's producer on the spoken-word record Inside Star Trek."
+  },
+  {
+   "title": "Surviving Haiti",
+   "authors": [
+    "David Black"
+   ],
+   "department": "Features",
+   "category": "Features",
+   "leaf": 50,
+   "topics": [
+    "Haiti",
+    "Poverty",
+    "Voodoo"
+   ],
+   "people": [
+    "Jean-Claude Duvalier",
+    "Aubelin Jolicoeur"
+   ],
+   "summary": "Black describes staying with a voodoo priest in the crowded Carrefour district and leaving Haiti under apparent secret-police surveillance."
+  },
+  {
+   "title": "Crawdoodah Gazette",
+   "authors": [
+    "Greg Mitchell"
+   ],
+   "department": "Crawdoodah Gazette",
+   "category": "News & Gossip",
+   "leaf": 58,
+   "topics": [
+    "Odd News"
+   ],
+   "people": [],
+   "summary": "A compilation of odd and pointed news items from wire and alternative press services."
+  },
+  {
+   "title": "Rev. Stevie Wonder Presents (Finally!): Psalms in the Key of Life",
+   "authors": [
+    "Jon Pareles"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 64,
+   "topics": [
+    "Soul"
+   ],
+   "people": [
+    "Stevie Wonder"
+   ],
+   "summary": "A favorable review of Songs in the Key of Life."
+  },
+  {
+   "title": "Chateaubriand and Collard Greens",
+   "authors": [
+    "Len Lyons"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 65,
+   "topics": [
+    "Jazz"
+   ],
+   "people": [
+    "Bill Evans",
+    "Mose Allison"
+   ],
+   "summary": "A paired review of Bill Evans' Montreux III and Mose Allison's Your Mind Is on Vacation."
+  },
+  {
+   "title": "Chatty Patty: Pissin' in Wax",
+   "authors": [
+    "Fred Schruers"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 66,
+   "topics": [
+    "Punk Rock"
+   ],
+   "people": [
+    "Patti Smith"
+   ],
+   "summary": "A disappointed review of Patti Smith's Radio Ethiopia."
+  },
+  {
+   "title": "Meanwhile, Downtown",
+   "authors": [
+    "Gene Sculatti"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 66,
+   "topics": [
+    "CBGB",
+    "Punk Rock"
+   ],
+   "people": [],
+   "summary": "A mixed review of the compilation Live at CBGB's."
+  },
+  {
+   "title": "Bryan's Perfect, Jesse's Excellent, Sammy's ... A Joke",
+   "authors": [
+    "Ed Naha"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 67,
+   "topics": [
+    "Singer-Songwriters"
+   ],
+   "people": [
+    "Bryan Ferry",
+    "Jesse Winchester",
+    "Ian Thomas Band",
+    "Sammy Walker"
+   ],
+   "summary": "A group review that praises Bryan Ferry and Jesse Winchester and is cooler on Ian Thomas and Sammy Walker."
+  },
+  {
+   "title": "Bolin, Slick, Montrose: Well, Ya Heard About the Guitar Strangler?",
+   "authors": [
+    "Bruce Malamut"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 69,
+   "topics": [
+    "Hard Rock",
+    "Guitar"
+   ],
+   "people": [
+    "Tommy Bolin",
+    "Earl Slick",
+    "Ronnie Montrose"
+   ],
+   "summary": "Reviews of new albums by three rock guitarists, with Tommy Bolin rated most highly."
+  },
+  {
+   "title": "Lumberjacks Aren't Sissies -- Ask BTO",
+   "authors": [
+    "Bart Testa"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 71,
+   "topics": [
+    "Canadian Rock"
+   ],
+   "people": [
+    "Rush",
+    "April Wine",
+    "Gino Vannelli",
+    "Eclipse",
+    "Bachman-Turner Overdrive"
+   ],
+   "summary": "A survey of the Canadian rock business through albums by Rush, April Wine, Gino Vannelli, Eclipse and BTO."
+  },
+  {
+   "title": "Session Solos: The Tracks of Their Tears",
+   "authors": [
+    "Alan Goodman"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 73,
+   "topics": [
+    "Session Musicians",
+    "Funk"
+   ],
+   "people": [
+    "Wah Wah Watson",
+    "Michael Henderson",
+    "Stuff",
+    "Hummingbird"
+   ],
+   "summary": "Reviews of four albums by studio players stepping out on their own."
+  },
+  {
+   "title": "Singin' in the Soaps",
+   "authors": [
+    "Mike Rogers"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 75,
+   "topics": [
+    "Country Music"
+   ],
+   "people": [
+    "Mary Kay Place"
+   ],
+   "summary": "A review of Tonight! At the Capri Lounge, Mary Kay Place's album in her Loretta Haggers persona."
+  },
+  {
+   "title": "Birdman of Malawi",
+   "authors": [
+    "Rob Patterson"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 76,
+   "topics": [
+    "African Music"
+   ],
+   "people": [
+    "Tony Bird"
+   ],
+   "summary": "A favorable review of Tony Bird's album drawing on his Malawi upbringing."
+  },
+  {
+   "title": "Robbin Plays It Soft",
+   "authors": [
+    "Scott Isler"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 76,
+   "topics": [
+    "Singer-Songwriters"
+   ],
+   "people": [
+    "Robbin Thompson"
+   ],
+   "summary": "A lukewarm review of Robbin Thompson's debut album."
+  },
+  {
+   "title": "Earth, Wind & Fire: Spirit",
+   "authors": [
+    "Gary Lambert"
+   ],
+   "department": "Capsule Reviews",
+   "category": "Record Reviews",
+   "leaf": 77,
+   "topics": [
+    "Funk",
+    "Soul"
+   ],
+   "people": [
+    "Earth, Wind & Fire"
+   ],
+   "summary": "High praise for the album Spirit."
+  },
+  {
+   "title": "Stanley Clarke: School Days",
+   "authors": [
+    "Bruce Malamut"
+   ],
+   "department": "Capsule Reviews",
+   "category": "Record Reviews",
+   "leaf": 77,
+   "topics": [
+    "Jazz Fusion"
+   ],
+   "people": [
+    "Stanley Clarke"
+   ],
+   "summary": "A mostly positive review of the bassist's School Days."
+  },
+  {
+   "title": "David Blue: Cupid's Arrow / Al Stewart: The Year of the Cat",
+   "authors": [
+    "Mitchell Schneider"
+   ],
+   "department": "Capsule Reviews",
+   "category": "Record Reviews",
+   "leaf": 77,
+   "topics": [
+    "Singer-Songwriters"
+   ],
+   "people": [
+    "David Blue",
+    "Al Stewart"
+   ],
+   "summary": "A joint review of two singer-songwriters' latest albums."
+  },
+  {
+   "title": "Paris: Big Towne, 2061 / Boston",
+   "authors": [
+    "Don Snowden"
+   ],
+   "department": "Capsule Reviews",
+   "category": "Record Reviews",
+   "leaf": 77,
+   "topics": [
+    "Hard Rock"
+   ],
+   "people": [
+    "Paris",
+    "Boston"
+   ],
+   "summary": "Pans Paris' second album and finds promise in Boston's debut."
+  },
+  {
+   "title": "Richie Havens: The End of the Beginning / Ralph Graham: Wisdom",
+   "authors": [
+    "Toby Goldstein"
+   ],
+   "department": "Capsule Reviews",
+   "category": "Record Reviews",
+   "leaf": 78,
+   "topics": [
+    "Singer-Songwriters",
+    "Soul"
+   ],
+   "people": [
+    "Richie Havens",
+    "Ralph Graham"
+   ],
+   "summary": "Favorable notices for Richie Havens' change of direction and Ralph Graham's first album."
+  },
+  {
+   "title": "Ted Nugent: Free-for-All",
+   "authors": [
+    "Don Snowden"
+   ],
+   "department": "Capsule Reviews",
+   "category": "Record Reviews",
+   "leaf": 79,
+   "topics": [
+    "Heavy Metal"
+   ],
+   "people": [
+    "Ted Nugent"
+   ],
+   "summary": "Finds the album a letdown after Nugent's first for Epic."
+  },
+  {
+   "title": "Manfred Mann's Earth Band: The Roaring Silence",
+   "authors": [
+    "Toby Goldstein"
+   ],
+   "department": "Capsule Reviews",
+   "category": "Record Reviews",
+   "leaf": 79,
+   "topics": [
+    "Rock"
+   ],
+   "people": [
+    "Manfred Mann's Earth Band"
+   ],
+   "summary": "Praises the band's covers, including Blinded by the Light."
+  },
+  {
+   "title": "Sparks: Big Beat",
+   "authors": [
+    "Gary Kenton"
+   ],
+   "department": "Capsule Reviews",
+   "category": "Record Reviews",
+   "leaf": 79,
+   "topics": [
+    "Rock"
+   ],
+   "people": [
+    "Sparks"
+   ],
+   "summary": "Says Sparks have streamlined their sound to good effect."
+  },
+  {
+   "title": "Robin Trower: Long Misty Days",
+   "authors": [
+    "Ed Naha"
+   ],
+   "department": "Capsule Reviews",
+   "category": "Record Reviews",
+   "leaf": 80,
+   "topics": [
+    "Guitar",
+    "Rock"
+   ],
+   "people": [
+    "Robin Trower"
+   ],
+   "summary": "An enthusiastic review of the guitarist's latest album."
+  },
+  {
+   "title": "Larry Hosford: CrossWords",
+   "authors": [
+    "Don Shewey"
+   ],
+   "department": "Capsule Reviews",
+   "category": "Record Reviews",
+   "leaf": 80,
+   "topics": [
+    "Country Music"
+   ],
+   "people": [
+    "Larry Hosford"
+   ],
+   "summary": "A friendly review of a country concept album about a troubled romance."
+  },
+  {
+   "title": "The Shape They're In: Playing Pick-Up with Bob and The Band",
+   "authors": [
+    "Timothy White"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 81,
+   "topics": [
+    "Bob Dylan",
+    "The Band"
+   ],
+   "people": [
+    "Bob Dylan",
+    "The Band"
+   ],
+   "summary": "A review of Dylan's live Hard Rain and The Best of The Band, defending the former and dismissing the compilation as needless."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Peter Knobler",
+   "role": "Editor"
+  },
+  {
+   "name": "John E. Davis",
+   "role": "Art Director"
+  },
+  {
+   "name": "Greg Mitchell",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Timothy White",
+   "role": "Managing Editor"
+  },
+  {
+   "name": "Mitchell Glazer",
+   "role": "Associate Editor"
+  },
+  {
+   "name": "Jim Trombetta",
+   "role": "West Coast Editor"
+  },
+  {
+   "name": "Gina Lobaco",
+   "role": "Assistant Editor"
+  },
+  {
+   "name": "Cathleen Davis",
+   "role": "Associate Art Director"
+  },
+  {
+   "name": "June Marie Bennett",
+   "role": "Art Assistant"
+  },
+  {
+   "name": "Barbara Charone",
+   "role": "London Correspondent"
+  },
+  {
+   "name": "Abbie Hoffman",
+   "role": "Travel Editor"
+  },
+  {
+   "name": "Jeffrey Roberts",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "Christine Chestis",
+   "role": "Account Executive"
+  },
+  {
+   "name": "Larry Smuckler",
+   "role": "Account Executive"
+  },
+  {
+   "name": "Annette Monaco",
+   "role": "Advertising Coordinator"
+  },
+  {
+   "name": "S.O. \"Shap\" Shapiro",
+   "role": "Circulation Consultant"
+  },
+  {
+   "name": "Nancy Sloan",
+   "role": "Subscription Manager"
+  },
+  {
+   "name": "Alf Knobler",
+   "role": "President/Publisher"
+  },
+  {
+   "name": "Norman Mosallem",
+   "role": "Cover Photography"
+  }
+ ]
+}

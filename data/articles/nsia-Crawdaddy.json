@@ -1,0 +1,145 @@
+{
+ "item": "nsia-Crawdaddy",
+ "label_date": "August 1975",
+ "kind": "excerpt",
+ "cover": "",
+ "about": "Photocopied Crawdaddy pages on political assassinations, collected in researcher Harold Weisberg's files: an August 1975 feature package and two later Crawdoodah columns.",
+ "note": "Pages from at least two, likely three, issues; no covers. File 0: August 1975 (printed folios). File 1: handwritten \"Crawdaddy Jan. 1976\", no printed date seen. File 2: March 1976 (printed folio on one page, handwritten on the other). Leaf numbers are within each file.",
+ "articles": [
+  {
+   "title": "The Assassination Please Almanac: The Brains Behind the President",
+   "authors": [
+    "Tom Miller"
+   ],
+   "department": "",
+   "category": "Politics",
+   "leaf": 0,
+   "topics": [
+    "JFK Assassination",
+    "Conspiracy Theories"
+   ],
+   "people": [
+    "John F. Kennedy",
+    "Lee Harvey Oswald"
+   ],
+   "summary": "A glossary and guide to the world of assassination researchers and their theories.",
+   "file": 0
+  },
+  {
+   "title": "38 with a Bullet",
+   "authors": [],
+   "department": "",
+   "category": "Politics",
+   "leaf": 2,
+   "topics": [
+    "Assassinations"
+   ],
+   "people": [],
+   "summary": "A chart of heads of state killed since 1935, with mock study questions.",
+   "file": 0
+  },
+  {
+   "title": "Stalking the Wild Conspiracy: 8 Questions to Ponder / 8 Theories to Ignore",
+   "authors": [
+    "TM"
+   ],
+   "department": "",
+   "category": "Politics",
+   "leaf": 3,
+   "topics": [
+    "Conspiracy Theories",
+    "JFK Assassination"
+   ],
+   "people": [],
+   "summary": "Two lists setting open questions about recent assassinations against far-fetched theories.",
+   "file": 0
+  },
+  {
+   "title": "And the Hits Just Keep On Comin'",
+   "authors": [],
+   "department": "",
+   "category": "Politics",
+   "leaf": 6,
+   "topics": [
+    "JFK Assassination"
+   ],
+   "people": [
+    "Penn Jones",
+    "Roger Craig"
+   ],
+   "summary": "A sidebar on Penn Jones's tally of mysterious deaths, centred on former Dallas deputy Roger Craig.",
+   "file": 0
+  },
+  {
+   "title": "The Oswald Tapes",
+   "authors": [
+    "Jeff Cohen"
+   ],
+   "department": "",
+   "category": "Politics",
+   "leaf": 7,
+   "topics": [
+    "JFK Assassination",
+    "Cuba"
+   ],
+   "people": [
+    "Lee Harvey Oswald"
+   ],
+   "summary": "Cohen examines Oswald's 1963 New Orleans radio appearances and prints a transcript of an interview with him.",
+   "file": 0
+  },
+  {
+   "title": "Sara Jane and Squeaky to the Rescue",
+   "authors": [
+    "Assassination Information Bureau"
+   ],
+   "department": "Crawdoodah",
+   "category": "Politics",
+   "leaf": 0,
+   "topics": [
+    "Assassinations",
+    "Gerald Ford"
+   ],
+   "people": [
+    "Sara Jane Moore",
+    "Lynette Fromme",
+    "Gerald Ford"
+   ],
+   "summary": "The bureau considers what the two attempts on President Ford's life did to the debate over assassination conspiracies.",
+   "file": 1
+  },
+  {
+   "title": "Ray of Hope in King Case",
+   "authors": [
+    "Assassination Information Bureau"
+   ],
+   "department": "Crawdoodah",
+   "category": "Politics",
+   "leaf": 0,
+   "topics": [
+    "Martin Luther King Jr.",
+    "Assassinations"
+   ],
+   "people": [
+    "James Earl Ray",
+    "Martin Luther King Jr."
+   ],
+   "summary": "The bureau reviews doubts about James Earl Ray's guilty plea and his account of a man called Raoul.",
+   "file": 2
+  },
+  {
+   "title": "...and Now: Shortshots",
+   "authors": [],
+   "department": "Crawdoodah",
+   "category": "News & Gossip",
+   "leaf": 1,
+   "topics": [
+    "News Briefs"
+   ],
+   "people": [],
+   "summary": "A page of short odd news items, including one on plant death and one on the Declaration of Independence signatures.",
+   "file": 2
+  }
+ ],
+ "masthead": []
+}

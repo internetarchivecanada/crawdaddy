@@ -1,0 +1,586 @@
+{
+ "item": "crawdaddy-1978-01-d-m-ia",
+ "label_date": "January 1978",
+ "kind": "issue",
+ "cover": "Dying Young in America",
+ "about": "A complete monthly issue themed on young people dying in America, with Michael Herr on rock concert violence, Susan Braudy on the televised Ronnie Zamora murder trial and Dan Aykroyd on motorcycle paintings, plus music, radio, television, travel and record reviews. Ted Nugent is on the cover.",
+ "note": "The contents page lists some pieces under different titles than the pages themselves (for example Firefight at 15 for Rock Is Hell and Kojak and the Killer Kid for Programmed to Kill!); page titles are used here.",
+ "articles": [
+  {
+   "title": "Editorial",
+   "authors": [
+    "Peter Knobler"
+   ],
+   "department": "Editorial",
+   "category": "Columns",
+   "leaf": 4,
+   "topics": [
+    "Youth Violence",
+    "Rock Concerts",
+    "Television"
+   ],
+   "people": [
+    "Michael Herr",
+    "Susan Braudy"
+   ],
+   "summary": "Knobler explains how the issue's theme of young people dying in America led to assignments on concert violence and a televised murder trial."
+  },
+  {
+   "title": "Letters",
+   "authors": [],
+   "department": "Letters",
+   "category": "Letters",
+   "leaf": 5,
+   "topics": [
+    "Elvis Presley",
+    "Readers",
+    "JFK Assassination"
+   ],
+   "people": [
+    "Elvis Presley",
+    "Bob Seger"
+   ],
+   "summary": "Readers argue over the magazine's coverage of Elvis Presley's death and respond to pieces on Bob Seger, the Kennedy assassination and record criticism."
+  },
+  {
+   "title": "P-Funk's Acid Test: The Dark Side of Gettin' Down",
+   "authors": [
+    "Timothy White"
+   ],
+   "department": "Crossroads",
+   "category": "Music",
+   "leaf": 11,
+   "topics": [
+    "Funk",
+    "Drugs"
+   ],
+   "people": [
+    "George Clinton",
+    "Parliament-Funkadelic"
+   ],
+   "summary": "A profile of George Clinton covering the P-Funk stage show, his Newark youth, his brother's death and a recording session in Detroit."
+  },
+  {
+   "title": "Static: Hey Mister, What's Free-Form on the Playlist?",
+   "authors": [
+    "Pete Fornatale",
+    "Josh Mills"
+   ],
+   "department": "Crossroads",
+   "category": "Features",
+   "leaf": 15,
+   "topics": [
+    "Radio",
+    "Music Business"
+   ],
+   "people": [
+    "Lee Abrams",
+    "Mike Harrison"
+   ],
+   "summary": "An argument that album-oriented rock formats and consultants are crowding out free-form progressive FM radio."
+  },
+  {
+   "title": "Al Jarreau's Saving Grace",
+   "authors": [
+    "Jon Pareles"
+   ],
+   "department": "Crossroads",
+   "category": "Music",
+   "leaf": 23,
+   "topics": [
+    "Jazz",
+    "Singers"
+   ],
+   "people": [
+    "Al Jarreau"
+   ],
+   "summary": "Jarreau talks about his vocal style, his success in Europe and his modest sales at home."
+  },
+  {
+   "title": "Bob Welch's Sentiments",
+   "authors": [
+    "Toby Goldstein"
+   ],
+   "department": "Crossroads",
+   "category": "Music",
+   "leaf": 23,
+   "topics": [
+    "Fleetwood Mac",
+    "Solo Careers"
+   ],
+   "people": [
+    "Bob Welch"
+   ],
+   "summary": "Welch discusses why he left Fleetwood Mac and the reception of his solo album French Kiss."
+  },
+  {
+   "title": "Cheap Trick on Tour: Rook Rock and Perverse Roll?",
+   "authors": [
+    "Michael Barackman"
+   ],
+   "department": "Crossroads",
+   "category": "Music",
+   "leaf": 25,
+   "topics": [
+    "Power Pop",
+    "Touring"
+   ],
+   "people": [
+    "Cheap Trick"
+   ],
+   "summary": "A night on the road with Cheap Trick around a Chicago homecoming show."
+  },
+  {
+   "title": "Dating Game: Time Goes Buy",
+   "authors": [
+    "Anne Nelson"
+   ],
+   "department": "Crossroads",
+   "category": "Other",
+   "leaf": 27,
+   "topics": [
+    "Calendars",
+    "Consumer Guide"
+   ],
+   "people": [],
+   "summary": "A wry survey of the new year's wall and desk calendars."
+  },
+  {
+   "title": "Bang the Gong Slowly",
+   "authors": [
+    "Robert Stephen Spitz"
+   ],
+   "department": "",
+   "category": "Film & TV",
+   "leaf": 29,
+   "topics": [
+    "Television",
+    "The Gong Show"
+   ],
+   "people": [
+    "Chuck Barris"
+   ],
+   "summary": "Backstage at The Gong Show, following its auditions, tapings, hopeful contestants and host."
+  },
+  {
+   "title": "Border Crossing",
+   "authors": [
+    "Abbie Hoffman"
+   ],
+   "department": "Travel",
+   "category": "Features",
+   "leaf": 35,
+   "topics": [
+    "Mexico",
+    "Travel"
+   ],
+   "people": [],
+   "summary": "The magazine's travel editor offers a guide to driving into Mexico, financing the trip by selling goods, and where to go and eat."
+  },
+  {
+   "title": "Rock Is Hell",
+   "authors": [
+    "Michael Herr"
+   ],
+   "department": "Dying Young in America",
+   "category": "Features",
+   "leaf": 44,
+   "topics": [
+    "Rock Concerts",
+    "Youth Violence",
+    "Touring"
+   ],
+   "people": [
+    "Ted Nugent",
+    "Aerosmith",
+    "Black Oak Arkansas",
+    "Tim Page"
+   ],
+   "summary": "Herr and photographer Tim Page spend several days with touring rock bands and compare the arenas to the Vietnam war zone."
+  },
+  {
+   "title": "Heavy Metal Silence",
+   "authors": [
+    "Dan Aykroyd"
+   ],
+   "department": "Dying Young in America",
+   "category": "Other",
+   "leaf": 51,
+   "topics": [
+    "Motorcycles",
+    "Painting"
+   ],
+   "people": [
+    "Tom Blackwell",
+    "Dan Aykroyd"
+   ],
+   "summary": "Aykroyd, a Harley rider, appreciates Tom Blackwell's photorealist paintings of motorcycles, reproduced with the text."
+  },
+  {
+   "title": "Programmed to Kill!",
+   "authors": [
+    "Susan Braudy"
+   ],
+   "department": "Dying Young in America",
+   "category": "Features",
+   "leaf": 55,
+   "topics": [
+    "Television",
+    "Crime",
+    "Trials"
+   ],
+   "people": [
+    "Ronnie Zamora",
+    "Ellis Rubin",
+    "Michael Gilbert"
+   ],
+   "summary": "An account of the televised Miami murder trial of 15-year-old Ronnie Zamora, whose defense blamed television violence."
+  },
+  {
+   "title": "Crawdoodah Gazette: news briefs",
+   "authors": [],
+   "department": "The Crawdoodah Gazette",
+   "category": "News & Gossip",
+   "leaf": 60,
+   "topics": [
+    "Nuclear Accidents",
+    "Immigration",
+    "Odd News"
+   ],
+   "people": [
+    "David Duke",
+    "Elton John"
+   ],
+   "summary": "Short news items, including emigre accounts of a Soviet nuclear waste disaster near Kyshtym and vigilante activity on the Mexican border."
+  },
+  {
+   "title": "Uncle Sam Puts Torch to Latin Lit",
+   "authors": [
+    "Roger Trilling"
+   ],
+   "department": "The Crawdoodah Gazette",
+   "category": "Politics",
+   "leaf": 61,
+   "topics": [
+    "Latin American Literature",
+    "Chile",
+    "Cultural Policy"
+   ],
+   "people": [
+    "Ronald Christ",
+    "Roger Stone"
+   ],
+   "summary": "A report on the mass resignations from the Center for Inter-American Relations after its literature director's trip to junta-ruled Chile, and on the center's corporate ties."
+  },
+  {
+   "title": "The Muckslinger: At Home with the Reagans",
+   "authors": [
+    "S.B. Whitehead"
+   ],
+   "department": "The Crawdoodah Gazette",
+   "category": "Humor & Comics",
+   "leaf": 62,
+   "topics": [
+    "Political Cartoons",
+    "Panama Canal"
+   ],
+   "people": [
+    "Ronald Reagan"
+   ],
+   "summary": "A cartoon lampooning Reagan's opposition to giving up the Panama Canal."
+  },
+  {
+   "title": "Shortshots",
+   "authors": [],
+   "department": "The Crawdoodah Gazette",
+   "category": "News & Gossip",
+   "leaf": 63,
+   "topics": [
+    "Odd News"
+   ],
+   "people": [],
+   "summary": "Brief offbeat items from wire services and newspapers."
+  },
+  {
+   "title": "The Prince, Chapter One: The Sermon on the Peanut",
+   "authors": [
+    "S.B. Whitehead"
+   ],
+   "department": "The Crawdoodah Gazette",
+   "category": "Humor & Comics",
+   "leaf": 63,
+   "topics": [
+    "Political Cartoons",
+    "Presidency"
+   ],
+   "people": [
+    "Jimmy Carter"
+   ],
+   "summary": "A comic strip about President Carter's falling popularity and campaign promises."
+  },
+  {
+   "title": "Mo' Dancing & Slick Debris",
+   "authors": [
+    "Robert Stephen Spitz"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 65,
+   "topics": [
+    "Pop Rock",
+    "Disco"
+   ],
+   "people": [
+    "Boz Scaggs"
+   ],
+   "summary": "A mostly disappointed review of Boz Scaggs's Down Two Then Left."
+  },
+  {
+   "title": "Cult No More?",
+   "authors": [
+    "Toby Goldstein"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 68,
+   "topics": [
+    "Hard Rock"
+   ],
+   "people": [
+    "Blue Oyster Cult"
+   ],
+   "summary": "A favorable review of Blue Oyster Cult's Spectres."
+  },
+  {
+   "title": "Armatrading's Forthright, Snow's Kinda Flaky",
+   "authors": [
+    "Fred Schruers"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 69,
+   "topics": [
+    "Singer-Songwriters"
+   ],
+   "people": [
+    "Joan Armatrading",
+    "Phoebe Snow"
+   ],
+   "summary": "A comparison of Armatrading's Show Some Emotion with Snow's Never Letting Go that favors Armatrading."
+  },
+  {
+   "title": "Smarts and Kraftwerk",
+   "authors": [
+    "Ira A. Robbins"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 71,
+   "topics": [
+    "Art Rock",
+    "Electronic Music"
+   ],
+   "people": [
+    "David Bowie",
+    "Brian Eno"
+   ],
+   "summary": "A review of David Bowie's Heroes, praising its vocal side over most of the instrumentals."
+  },
+  {
+   "title": "Close Encounters of the Nurd Kind",
+   "authors": [
+    "Edward Michael Naha"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 73,
+   "topics": [
+    "Rock",
+    "Pop",
+    "Satire"
+   ],
+   "people": [
+    "Meat Loaf",
+    "Chicago",
+    "The Carpenters",
+    "Dead Boys",
+    "Jane Olivor"
+   ],
+   "summary": "A science-fiction spoof that reviews five albums, panning most and championing Meat Loaf's Bat Out of Hell."
+  },
+  {
+   "title": "Graham & Rod: Ragged to Riches",
+   "authors": [
+    "Dave Schulps"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 75,
+   "topics": [
+    "Rock"
+   ],
+   "people": [
+    "Rod Stewart",
+    "Graham Parker"
+   ],
+   "summary": "A paired review of Stewart's Footloose and Fancy Free and Parker's Stick to Me that prefers Parker."
+  },
+  {
+   "title": "Lights Off",
+   "authors": [
+    "Michael Barackman"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 78,
+   "topics": [
+    "Pop Rock"
+   ],
+   "people": [
+    "Electric Light Orchestra",
+    "Jeff Lynne"
+   ],
+   "summary": "A mixed review of Electric Light Orchestra's Out of the Blue."
+  },
+  {
+   "title": "Capsule Reviews",
+   "authors": [
+    "Fred Bouchard",
+    "Robert Stephen Spitz",
+    "Rob Patterson",
+    "Jon Pareles"
+   ],
+   "department": "Records",
+   "category": "Record Reviews",
+   "leaf": 80,
+   "topics": [
+    "Jazz",
+    "Rock",
+    "Progressive Rock"
+   ],
+   "people": [
+    "Chick Corea",
+    "Eddie Money",
+    "Nick Jameson",
+    "Gentle Giant"
+   ],
+   "summary": "Short reviews of albums by Chick Corea, Eddie Money, Nick Jameson and Gentle Giant."
+  },
+  {
+   "title": "A History of Electric Pianos",
+   "authors": [
+    "Phil Galdston",
+    "Peter Thom"
+   ],
+   "department": "MusicWare",
+   "category": "Music",
+   "leaf": 81,
+   "topics": [
+    "Musical Instruments",
+    "Electric Piano"
+   ],
+   "people": [
+    "Harold Rhodes"
+   ],
+   "summary": "A history and player's comparison of the main electric and electronic pianos."
+  },
+  {
+   "title": "The Hook",
+   "authors": [
+    "Denis Boyles"
+   ],
+   "department": "The Hook",
+   "category": "Columns",
+   "leaf": 83,
+   "topics": [
+    "Racism",
+    "Crime",
+    "New York City"
+   ],
+   "people": [],
+   "summary": "Boyles recounts witnessing a fatal beating of a black youth by neighborhood men in New York and being threatened for calling the police."
+  }
+ ],
+ "masthead": [
+  {
+   "name": "Peter Knobler",
+   "role": "Editor"
+  },
+  {
+   "name": "Ray Hooper",
+   "role": "Art Director"
+  },
+  {
+   "name": "Timothy White",
+   "role": "Senior Editor"
+  },
+  {
+   "name": "Mitchell Glazer",
+   "role": "Executive Editor"
+  },
+  {
+   "name": "Denis Boyles",
+   "role": "Features Editor"
+  },
+  {
+   "name": "Jon Pareles",
+   "role": "Reviews Editor"
+  },
+  {
+   "name": "Jim Trombetta",
+   "role": "West Coast Editor"
+  },
+  {
+   "name": "Marilyn MacDonald",
+   "role": "Assoc. Art Director/Production Manager"
+  },
+  {
+   "name": "Michele Brand",
+   "role": "Assist. Art Director"
+  },
+  {
+   "name": "Abbie Hoffman",
+   "role": "Travel Editor"
+  },
+  {
+   "name": "Larry Smuckler",
+   "role": "Advertising Director"
+  },
+  {
+   "name": "John Gooden",
+   "role": "West Coast Ad Manager"
+  },
+  {
+   "name": "Michael Mermall",
+   "role": "Account Executive"
+  },
+  {
+   "name": "Craig Warner",
+   "role": "Account Executive"
+  },
+  {
+   "name": "Mary Lamont",
+   "role": "Ad Coordinator"
+  },
+  {
+   "name": "\"Shap\" Shapiro",
+   "role": "Newsstand Consultant"
+  },
+  {
+   "name": "Nancy Sloan",
+   "role": "Subscription Manager"
+  },
+  {
+   "name": "Gayle Blackston",
+   "role": "Public Relations"
+  },
+  {
+   "name": "Leonard Dugow",
+   "role": "Associate Publisher"
+  },
+  {
+   "name": "Alf Knobler",
+   "role": "President/Publisher"
+  }
+ ]
+}
