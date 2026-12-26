@@ -1,13 +1,13 @@
 # Security and accessibility checks
 
-**Status: not passing.** 1 of 3 checks have open items. Each one below has a recommended fix. Make the fixes, then re-run the explorer-checks skill. This file is replaced on every run.
+**Status: passing.** All three checks passed on 2026-12-26 at commit `daf32c15c3`. Nothing is open. Advisory items below are optional.
 
 | | |
 |---|---|
 | Explorer | https://github.com/internetarchivecanada/crawdaddy |
-| Commit | `1db4bda625` on `explorer-checks` |
+| Commit | `daf32c15c3` on `explorer-checks` |
 | Date | 2026-12-26 |
-| Pages checked | `docs/`, `docs/issues.html`, `docs/topics.html`, `docs/people.html`, `docs/writers.html`, `docs/search.html?q=marley`, `docs/about.html`, `docs/issues/crawdaddy-1976-07-dn-lg-ia.html`, `docs/issues/john-lennon-interview-crawdaddy-1974-03.html`, `docs/topics/reggae.html`, `docs/404.html` |
+| Pages checked | `docs/`, `docs/issues.html`, `docs/topics.html`, `docs/people.html`, `docs/writers.html`, `docs/search.html?q=the+who`, `docs/about.html`, `docs/issues/crawdaddy-1976-07-dn-lg-ia.html`, `docs/issues/john-lennon-interview-crawdaddy-1974-03.html`, `docs/topics/reggae.html`, `docs/404.html` |
 | Served from | repository root, served locally |
 | Live site (headers) | https://internetarchivecanada.github.io/crawdaddy/ |
 | Standard | WCAG 2.2 Level AA |
@@ -22,7 +22,16 @@
 |---|---|---:|---:|---:|
 | Code validity | Pass | 0 | 0 | 0 |
 | Code security | Pass | 0 | 0 | 1 |
-| Accessibility (WCAG 2.2 AA) | **Not passing** | 3 | 0 | 1 |
+| Accessibility (WCAG 2.2 AA) | Pass | 0 | 0 | 0 |
+
+## Standards met
+
+Checked December 26, 2026 at commit `daf32c15c3`, on the pages listed above:
+
+- **WCAG 2.2 Level AA**: every Level A and AA success criterion, by automated tests and a manual review of each criterion (checklists under each check below).
+- **WCAG 2.1 Level AA** and **WCAG 2.0 Level AA**, which WCAG 2.2 includes. 4.1.1 Parsing, dropped from 2.2 but still in 2.0 and 2.1, is covered by the code validity check (no HTML parse errors, no duplicate ids).
+- These are the web content requirements of **Section 508** (US federal; WCAG 2.0 AA) and **EN 301 549** clause 9 (WCAG 2.1 AA).
+- Security was checked against the OWASP Top 10:2025 risks and ASVS 5.0.0 chapters that apply to an explorer; each finding and checklist item names its category. That is not an ASVS verification at any level.
 
 ## What a pass means
 
@@ -66,50 +75,19 @@ No open items.
 
 ## Accessibility (WCAG 2.2 AA)
 
-### `A-8852d9` Page scrolls sideways at 320 px wide
+No open items.
 
-- **Must fix** · found by explorer-checks · WCAG 1.4.10
-- **Where:** `/docs/`
-
-```text
-12px wider than the viewport
-```
-
-**Recommended fix:** Let content wrap at narrow widths: max-width:100% on media and tables in a scrolling container, no fixed widths over 320px. Data tables may scroll inside their own container.
-
-### `A-959ccc` Topic, person and writer pages jump from a level 1 to a level 3 heading
-
-- **Must fix** · found by review · WCAG 1.3.1
-- **Where:** `build/build.py: entry() and group_pages()`
-
-```text
-axe heading-order on docs/topics/reggae.html
-```
-
-**Recommended fix:** Give entry() a heading level and use h2 on topic, person and writer pages, styled like the current h3; rebuild.
-
-### `A-d77316` Focus outline is hard to see on the dark red header and front-page banner
-
-- **Must fix** · found by review · WCAG 1.4.11
-- **Where:** `docs/assets/style.css: a:focus-visible,input:focus-visible,button:focus-visible`
-
-```text
-#1d5fd0 outline on #6d0f14 is about 2.1:1; 3:1 is needed
-```
-
-**Recommended fix:** Add `.top a:focus-visible,.cover :focus-visible,footer a:focus-visible{outline-color:#fff}`.
-
-<details><summary>Manual checklist (30 pass, 3 fail, 18 n/a)</summary>
+<details><summary>Manual checklist (33 pass, 0 fail, 18 n/a)</summary>
 
 | Item | Result | Note |
 |---|---|---|
 | 1.1.1 Non-text content | pass | Card images are decorative beside text; issue cover has alt; logo has alt. |
-| 1.3.1 Info and relationships | fail | Heading jump on topic, person and writer pages; see finding. |
+| 1.3.1 Info and relationships | pass | Headings step in order on all checked pages. |
 | 1.3.2 Meaningful sequence | pass | DOM order matches reading order. |
 | 1.4.1 Use of color | pass | Current nav item has an underline bar and aria-current. |
-| 1.4.11 Non-text contrast | fail | Focus outline on dark red; see finding. |
+| 1.4.11 Non-text contrast | pass | Focus outline is white on dark backgrounds, blue on light. |
 | 1.4.4 Resize text / 1.4.12 Text spacing | pass | Checked at 640px wide and with added text spacing; nothing cut off. |
-| 1.4.10 Reflow | fail | Front page is 12px too wide at 320px (automated finding). |
+| 1.4.10 Reflow | pass | No sideways scroll at 320px. |
 | 1.4.3 Contrast (minimum) | pass | Solid-colour text pairs checked. |
 | 2.4.4 Link purpose | pass | Links name their article, issue or page. |
 | 2.4.6 Headings and labels | pass | Headings and labels describe content. |
@@ -175,13 +153,18 @@ axe heading-order on docs/topics/reggae.html
 
 </details>
 
-## Advisory (2)
+## Fixed since the last run
+
+- `A-8852d9` Page scrolls sideways at 320 px wide
+- `A-959ccc` Topic, person and writer pages jump from a level 1 to a level 3 heading
+- `A-d77316` Focus outline is hard to see on the dark red header and front-page banner
+
+## Advisory (1)
 
 Optional. These items never block a pass.
 
 | Id | Check | Item | Where | Reference | Suggestion |
 |---|---|---|---|---|---|
 | `S-83ea71` | security | No x-content-type-options header | `https://internetarchivecanada.github.io/crawdaddy/` | A02:2025 · ASVS V3 | Set it; it stops browsers guessing content types. It has no <meta> form, so on a host that cannot set headers (GitHub Pages) it stays open; the explorer's owners decide whether that matters enough to change host. |
-| `A-2060bf` | accessibility | Heading levels should only increase by one | `/docs/topics/reggae.html heading-order` |  | Ensure the order of headings is semantically correct See https://dequeuniversity.com/rules/axe/4.14/heading-order?application=axeAPI |
 
-<!-- explorer-checks:state {"passing": false, "date": "2026-12-26", "commit": "1db4bda6256a3765ae809e7130ce29f0f20bcc53", "open": ["A-8852d9", "A-959ccc", "A-d77316"], "titles": {"A-8852d9": "Page scrolls sideways at 320 px wide", "A-d77316": "Focus outline is hard to see on the dark red header and front-page banner", "A-959ccc": "Topic, person and writer pages jump from a level 1 to a level 3 heading"}} -->
+<!-- explorer-checks:state {"passing": true, "date": "2026-12-26", "commit": "daf32c15c399b7f7f07f22dfe77f7b4e99113e97", "open": [], "titles": {}} -->
