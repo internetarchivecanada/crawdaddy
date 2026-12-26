@@ -8,6 +8,7 @@ body{margin:0;background:var(--paper);color:var(--ink);font:1.05rem/1.55 var(--b
 a{color:var(--link)}
 a:focus-visible,input:focus-visible,button:focus-visible{outline:3px solid #1d5fd0;outline-offset:2px}
 .wrap{max-width:70rem;margin:0 auto;padding:0 1.1rem}
+.top a:focus-visible,.cover :focus-visible,footer a:focus-visible{outline-color:#fff}
 .skip{position:absolute;left:-999rem}.skip:focus{left:1rem;top:.5rem;background:#fff;padding:.5rem;z-index:2}
 h1,h2,h3,nav,.kicker,.tag,.counts,.strap,label,button,.button,.when,.line{font-family:var(--cond)}
 h1{font-size:clamp(2rem,5vw,3rem);line-height:1;text-transform:uppercase;margin:1.4rem 0 .6rem}
@@ -22,7 +23,7 @@ nav a:hover,nav a[aria-current]{border-color:var(--yellow)}
 .nameplate span{font-family:var(--cond);font-size:.3em;letter-spacing:.3em;color:#fff;text-shadow:none;display:inline-block}
 .nameplate.small{font-size:1.7rem;text-decoration:none}
 .cover{background:var(--red);color:#fff;text-align:center;margin:0 calc(50% - 50vw);padding:1.6rem 1.1rem 2rem;border-bottom:8px solid var(--yellow)}
-.cover h1{font-size:clamp(2.6rem,12vw,9rem);text-transform:uppercase;margin:.3rem 0 .6rem}
+.cover h1{font-size:clamp(2rem,11vw,9rem);text-transform:uppercase;margin:.3rem 0 .6rem}
 .cover h1 span{display:block;font-size:.2em;margin-top:.5rem}
 .cover .dek{margin-left:auto;margin-right:auto;color:#fff}
 .strap{text-transform:uppercase;font-weight:700;letter-spacing:.12em;margin:0;border-bottom:2px solid var(--yellow);display:inline-block}
@@ -48,7 +49,8 @@ button,.button{font-weight:700;text-transform:uppercase;font-size:1rem;backgroun
 .note{border-left:5px solid var(--yellow);background:#fff8e6;padding:.5rem .8rem}
 .toc{list-style:none;padding:0}
 .toc li{border-bottom:1px solid #b9ab90;padding:.7rem 0}
-.toc h3{margin:.1rem 0;font-size:1.45rem;line-height:1.1;text-transform:uppercase}
+.toc h2{border:0;padding:0;letter-spacing:normal}
+.toc h2,.toc h3{margin:.1rem 0;font-size:1.45rem;line-height:1.1;text-transform:uppercase}
 .toc p{margin:.2rem 0}
 .kicker{font-weight:700;text-transform:uppercase;font-size:.9rem;color:var(--mute);margin:0}
 .by{font-style:italic}

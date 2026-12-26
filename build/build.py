@@ -182,13 +182,13 @@ def links(values, folder, rel):
     return ", ".join(f'<a href="{rel}{folder}/{slug(v)}.html">{E(v)}</a>' for v in values)
 
 
-def entry(a, rel, show_issue=True):
+def entry(a, rel, show_issue=True, level=3):
     item = a["item"]
     where = f'<a href="{rel}issues/{item["slug"]}.html">{E(item["label"])}</a> · ' if show_issue else ""
     by = f' <span class="by">by {links(a["authors"], "writers", rel)}</span>' if a["authors"] else ""
     topics = f'<p class="tags">{links(a["topics"], "topics", rel)}</p>' if a["topics"] else ""
     return (f'<li><p class="kicker">{where}{E(a["category"])}</p>'
-            f'<h3><a href="{E(scan_url(item, a["leaf"], a["file"]))}">{E(a["title"])}</a></h3>'
+            f'<h{level}><a href="{E(scan_url(item, a["leaf"], a["file"]))}">{E(a["title"])}</a></h{level}>'
             f'<p>{E(a["summary"])}{by}</p>{topics}</li>')
 
 
@@ -198,7 +198,7 @@ def group_pages(folder, title, intro, groups, here, key):
                    for n in names)
     page(f"{folder}.html", title, f'<h1>{title}</h1><p class="dek">{intro}</p><ul class="index">{rows}</ul>', here=here)
     for n in names:
-        arts = "".join(entry(a, "../") for a in groups[n])
+        arts = "".join(entry(a, "../", level=2) for a in groups[n])
         page(f"{folder}/{slug(n)}.html", n,
              f'<h1>{E(n)}</h1><p class="dek">{plural(len(groups[n]), "article")}</p><ul class="toc">{arts}</ul>', here=here)
 
