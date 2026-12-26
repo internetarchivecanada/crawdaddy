@@ -1,7 +1,7 @@
 # Crawdaddy Explorer: validation report
 
 - Live: https://internetarchivecanada.github.io/crawdaddy/
-- Repository: https://github.com/internetarchivecanada/crawdaddy, commit `daf32c1` (local branch `explorer-checks`)
+- Repository: https://github.com/internetarchivecanada/crawdaddy, commit `2e91994` (branch `explorer-checks`)
 - Date: December 26, 2026. Checker 2026.11.30.1, axe-core 4.14.1.
 - Pages checked: front, issues, topics, people, writers, search, about, two issue pages, one topic page, 404.
 
