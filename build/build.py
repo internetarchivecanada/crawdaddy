@@ -156,7 +156,7 @@ def page(path, title, body, *, here="", script="", front=False):
 <footer>
 <div class="wrap">
 <p>A Wayback Machine Labs experiment, Internet Archive. Not published by or affiliated with Crawdaddy or the owners of its name.</p>
-<p>Scans from items at the <a href="https://archive.org/">Internet Archive</a>. Made by Claude at the direction of Mark Graham; <a href="{rel}about.html">how it was made</a>.</p>
+<p>Scans from items at the <a href="https://archive.org/">Internet Archive</a>. Made by Claude at the direction of Mark Graham and inspired by former Crawdaddy editor Greg Mitchell; <a href="{rel}about.html">how it was made</a>.</p>
 <p>Feedback? <a href="mailto:info@archive.org?subject={quote(TITLE)}">Email us</a></p>
 {a11y}<p>Last updated {STAMP}</p>
 </div>
