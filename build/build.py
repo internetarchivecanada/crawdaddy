@@ -30,12 +30,6 @@ MONTHS = ["", "January", "February", "March", "April", "May", "June", "July", "A
           "October", "November", "December"]
 CATEGORIES = ["Features", "Interviews", "Music", "Record Reviews", "Film & TV", "Books", "Politics",
               "Humor & Comics", "Columns", "Letters", "News & Gossip", "Other"]
-STOP = set("""the and for that with this are was were from have has had not but they their them its his her
-she him you your our out all one can will would could should what when who which there been being more
-than then into over also some such only other about after before because between through during where
-these those how any may might must very just like even most much many well here each""".split())
-
-
 def E(s):
     return html.escape(str(s), quote=True)
 
@@ -202,13 +196,13 @@ def links(values, folder, rel):
     return ", ".join(f'<a href="{rel}{folder}/{slug(v)}.html">{E(v)}</a>' for v in values)
 
 
-def entry(a, rel, show_issue=True):
+def entry(a, rel, show_issue=True, level=3):
     item = a["item"]
     where = f'<a href="{rel}issues/{item["slug"]}.html">{E(item["label"])}</a> · ' if show_issue else ""
     by = f' <span class="by">by {links(a["authors"], "writers", rel)}</span>' if a["authors"] else ""
     topics = f'<p class="tags">{links(a["topics"], "topics", rel)}</p>' if a["topics"] else ""
     return (f'<li><p class="kicker">{where}{E(a["category"])}</p>'
-            f'<h3><a href="{E(scan_url(item, a["leaf"], a["file"]))}">{E(a["title"])}</a></h3>'
+            f'<h{level}><a href="{E(scan_url(item, a["leaf"], a["file"]))}">{E(a["title"])}</a></h{level}>'
             f'<p>{E(a["summary"])}{by}</p>{topics}</li>')
 
 
@@ -218,7 +212,7 @@ def group_pages(folder, title, intro, groups, here, key):
                    for n in names)
     page(f"{folder}.html", title, f'<h1>{title}</h1><p class="dek">{intro}</p><ul class="index">{rows}</ul>', here=here)
     for n in names:
-        arts = "".join(entry(a, "../") for a in groups[n])
+        arts = "".join(entry(a, "../", level=2) for a in groups[n])
         page(f"{folder}/{slug(n)}.html", n,
              f'<h1>{E(n)}</h1><p class="dek">{plural(len(groups[n]), "article")}</p><ul class="toc">{arts}</ul>', here=here)
 
@@ -235,7 +229,7 @@ def search_data(items):
             file = int(path.suffixes[-2][1:])
             parts = re.split(r"=== LEAF (\d+) ===", path.read_text())
             for leaf, text in zip(parts[1::2], parts[2::2]):
-                words = sorted({w for w in re.findall(r"[a-z][a-z']{2,}", text.lower()) if w not in STOP})
+                words = sorted(set(re.findall(r"[a-z0-9']+", text.lower())))
                 if words:
                     pages.append([i["label"], int(leaf), scan_url(i, int(leaf), file), " ".join(words)])
     return {"articles": articles, "pages": pages}
