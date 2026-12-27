@@ -23,6 +23,7 @@ python3 build/build.py     # data/ + raw/ + raw-ocr/ -> docs/ (the published sit
 - `data/items.json`: the archive.org items used.
 - `data/articles/<item>.json`: the articles, people, topics and summaries. **Claude, an AI model, compiled these
   by reading the OCR text and page images in December 2026.** They can contain mistakes; correct them here and rebuild.
+- `data/text-files.json`: the archive.org full-text file of each item, linked from search results.
 - `data/aliases.tsv`: variant spelling of a name, tab, the name to use.
 - `docs/data/search.json`: which words appear on which page. The magazine's text is not copied into this
   repository (`raw/` and `raw-ocr/` are ignored).

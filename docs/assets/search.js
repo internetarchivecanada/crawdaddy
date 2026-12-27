@@ -19,6 +19,12 @@
     if (url.startsWith("https://archive.org/")) a.href = url;
     return a;
   };
+  // the Internet Archive's plain text of the whole item; some items (single pictures) have none
+  const textLink = (url, label) => {
+    const a = link("Full text", url);
+    a.setAttribute("aria-label", "Full text of the whole " + label + " item");
+    return a;
+  };
   status.textContent = "Searching…";
   fetch("data/search.json").then((r) => {
     if (!r.ok) throw new Error(r.status);
@@ -41,16 +47,23 @@
         const h = el("h3");
         h.append(link(a.t, a.u));
         li.append(el("p", a.i, "kicker"), h, el("p", a.s));
+        if (a.x) {
+          const more = el("p");
+          more.append(textLink(a.x, a.i));
+          li.append(more);
+        }
         list.append(li);
       });
       out.append(list);
     }
     if (pages.length) {
       out.append(el("h2", "Scanned pages"));
+      out.append(el("p", "A page link opens the scan. Full text opens the Internet Archive's machine-read text of the whole item, so search within it for your word."));
       const list = el("ul", "", "index");
       pages.slice(0, 300).forEach((p) => {
         const li = el("li");
         li.append(link(p[0] + ", scan page " + (p[1] + 1), p[2]));
+        if (p[4]) li.append(" · ", textLink(p[4], p[0]));
         list.append(li);
       });
       out.append(list);

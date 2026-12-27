@@ -6,6 +6,7 @@
 data/items.json        one record per archive.org item
 data/articles/*.json   one record per item: cover line, articles, masthead
 data/aliases.tsv       variant name <tab> name to use
+data/text-files.json   archive.org's full-text files of each item, numbered as in raw/ (linked, not copied)
 data/microfilm.json    identifiers of the microfilm issues (restricted: linked, never read or indexed)
 """
 import datetime
@@ -217,11 +218,17 @@ def group_pages(folder, title, intro, groups, here, key):
              f'<h1>{E(n)}</h1><p class="dek">{plural(len(groups[n]), "article")}</p><ul class="toc">{arts}</ul>', here=here)
 
 
+def text_url(item, file=0):
+    """archive.org's plain text of a whole item (or of one file of it), if it has one."""
+    names = json.loads((ROOT / "data/text-files.json").read_text()).get(item["id"], [])
+    return f"https://archive.org/download/{item['id']}/{quote(names[file])}" if file < len(names) else ""
+
+
 def search_data(items):
     """One record per article, and for each scanned page the set of words on it (not the text)."""
     articles = [{"t": a["title"], "b": ", ".join(a["authors"]), "p": ", ".join(a["people"]),
                  "k": ", ".join(a["topics"]), "s": a["summary"], "i": i["label"],
-                 "u": scan_url(i, a["leaf"], a["file"])} for i in items for a in i["articles"]]
+                 "u": scan_url(i, a["leaf"], a["file"]), "x": text_url(i, a["file"])} for i in items for a in i["articles"]]
     pages = []
     for i in items:
         # raw/ (archive.org's OCR) and raw-ocr/ (ours), each <item>.<file number>.txt; a page has the words of both
@@ -234,7 +241,7 @@ def search_data(items):
                     found[file, int(leaf)].update(re.findall(r"[a-z0-9']+", text.lower()))
         for (file, leaf), words in sorted(found.items()):
             if words:
-                pages.append([i["label"], leaf, scan_url(i, leaf, file), " ".join(sorted(words))])
+                pages.append([i["label"], leaf, scan_url(i, leaf, file), " ".join(sorted(words)), text_url(i, file)])
     return {"articles": articles, "pages": pages}
 
 
