@@ -8,8 +8,9 @@ Read and search *Crawdaddy*, the American rock and roll magazine, from the issue
 Live: <https://internetarchivecanada.github.io/crawdaddy/> (GitHub Pages; "serverless").
 Tile: Wayback Machine Labs, <https://wayback-labs.sf.archive.org/>.
 
-It holds 3 full issues and 7 excerpts, not a complete run. The microfilm collection
-[`pub_feature`](https://archive.org/details/pub_feature) had no publicly visible issues in December 2026.
+It indexes 3 full issues and 7 excerpts, not a complete run, and links the 48 microfilm issues (January 1975
+to December 1978) in [`pub_feature`](https://archive.org/details/pub_feature). Those are access-restricted and kept out
+of archive.org search, so only their addresses are used (`data/microfilm.json`).
 
 ## How it was built
 
