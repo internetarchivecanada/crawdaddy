@@ -6,6 +6,7 @@
 data/items.json        one record per archive.org item
 data/articles/*.json   one record per item: cover line, articles, masthead
 data/aliases.tsv       variant name <tab> name to use
+data/microfilm.json    identifiers of the microfilm issues (restricted: linked, never read or indexed)
 """
 import datetime
 import html
@@ -172,6 +173,25 @@ def card(item, rel=""):
             f'<span class="line">{E(item["cover"])}</span><span class="tag">{what}</span></a></li>')
 
 
+def microfilm():
+    """The microfilm issues, linked by year. Only their addresses are used, none of their content."""
+    years = defaultdict(list)
+    for ident in json.loads((ROOT / "data/microfilm.json").read_text()):
+        m = re.fullmatch(r"sim_feature_(19\d\d)-(0[1-9]|1[0-2])(_\d+)?", ident)
+        if not m:
+            raise SystemExit(f"unexpected identifier: {ident}")
+        years[m[1]].append((int(m[2]), ident))
+    rows = "".join(
+        f'<h3>{year}</h3><ul class="months">' + "".join(
+            f'<li><a href="https://archive.org/details/{ident}" aria-label="{MONTHS[n]} {year}">{MONTHS[n]}</a></li>'
+            for n, ident in sorted(found)) + "</ul>"
+        for year, found in sorted(years.items()))
+    count = sum(len(f) for f in years.values())
+    return count, (f'<h2 id="microfilm">On microfilm</h2><p class="dek">{count} issues, every month from January 1975 '
+                   'to December 1978, at the Internet Archive. Access is restricted to readers with print disabilities, '
+                   f'so their articles are not listed or searched here.</p>{rows}')
+
+
 def links(values, folder, rel):
     return ", ".join(f'<a href="{rel}{folder}/{slug(v)}.html">{E(v)}</a>' for v in values)
 
@@ -231,21 +251,24 @@ def main():
     full = [i for i in items if i["kind"] == "issue"]
     total = sum(len(i["articles"]) for i in items)
 
+    reels, reels_html = microfilm()
+
     front = f"""<div class="cover">
 <p class="strap">The original magazine of rock, at the Internet Archive</p>
 <h1 class="nameplate">Crawdaddy <span>Explorer</span></h1>
 <p class="dek">{E(DESC)}</p>
-<p class="counts">{plural(len(full), "full issue")} · {plural(len(items) - len(full), "excerpt")} · {plural(total, "article")}</p>
+<p class="counts">{plural(len(full), "full issue")} · {plural(len(items) - len(full), "excerpt")} · {plural(total, "article")} · <a href="#microfilm">{reels} issues on microfilm</a></p>
 <form class="find" action="search.html" method="get" role="search">
 <label for="q">Search the magazine</label><span><input id="q" name="q" type="search" autocomplete="off"><button>Search</button></span></form>
 </div>
 <h2>On the newsstand</h2>
 <ul class="rack">{"".join(card(i) for i in items)}</ul>
-<p class="dek">Founded by Paul Williams in 1966. These are the pieces we found scanned, not a complete run.
-<a href="about.html">What is missing</a>.</p>"""
+<p class="dek">Founded by Paul Williams in 1966. The articles here come from the items anyone can read, not a complete run.
+<a href="about.html">What is missing</a>.</p>
+{reels_html}"""
     page("index.html", TITLE, front, front=True)
     page("issues.html", "Issues", f'<h1>Issues</h1><p class="dek">Oldest first.</p><ul class="rack">'
-         f'{"".join(card(i) for i in items)}</ul>', here="issues.html")
+         f'{"".join(card(i) for i in items)}</ul>{reels_html}', here="issues.html")
 
     for i in items:
         img = (f'<img src="../img/covers/{i["id"]}.jpg" alt="Cover or first page of the {E(i["label"])} item">'
@@ -282,7 +305,7 @@ def main():
 <h2>Sources</h2>
 <p>These public items at the Internet Archive, uploaded by various people:</p><ul>{held}</ul>
 <h2>What is missing</h2>
-<p>Most of the magazine. The Internet Archive has a <a href="https://archive.org/details/pub_feature">microfilm collection for Crawdaddy</a> described as covering 1975 to 1979, but we found no publicly visible issues in it when this was built. A second upload of the January 1978 issue is left out. The book <a href="https://archive.org/details/veryseventies00pete"><i>Very Seventies</i></a> gathers writing from the magazine and can be borrowed.</p>
+<p>The articles, topics and search here cover only the items listed above. The Internet Archive also has {reels} issues in its <a href="https://archive.org/details/pub_feature">microfilm collection for Crawdaddy</a>, <a href="issues.html#microfilm">every month from January 1975 to December 1978</a>. Access to them is restricted to readers with print disabilities, so their text is not read or indexed here. They do not appear in archive.org search, which is why an earlier version of this page said none were visible. We found no microfilm issues from 1979 or from before 1975. A second upload of the January 1978 issue is left out. The book <a href="https://archive.org/details/veryseventies00pete"><i>Very Seventies</i></a> gathers writing from the magazine and can be borrowed.</p>
 <h2>How it was made</h2>
 <p>Claude, an AI model, read the machine-read text and page images in December 2026 and listed the articles, topics, people and summaries. It can make mistakes, and machine reading of old type is imperfect, so check the scan. The pages are plain HTML, CSS and JavaScript, generated with Python. The search looks up which words appear on which page; the magazine's text is not copied into this site. Cover images are from the scans; the rights to the magazine stay with their owners.</p></div>""",
          here="about.html")
