@@ -31,6 +31,8 @@ python3 build/build.py     # data/ + raw/ + raw-ocr/ -> docs/ (the published sit
 **Design.** After the 1970s covers: a tall yellow nameplate on dark red, condensed cover lines and a heavy rule.
 Drawn in CSS with fonts on the reader's device; no artwork from the magazine other than the cover scans.
 
+"Page text" in search results asks archive.org for one page's OCR text when clicked and shows it; none is stored here.
+
 Python standard library only; plain HTML, CSS and JavaScript, no server, no third-party scripts.
 Pages are published from `main`, folder `/docs`. The design follows
 [nuclear-times](https://github.com/internetarchivecanada/nuclear-times).

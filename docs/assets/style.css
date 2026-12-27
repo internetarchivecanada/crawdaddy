@@ -65,3 +65,8 @@ footer a{color:var(--yellow)}
 .counts a:focus-visible{outline-color:#fff}
 .months{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.2rem 1.1rem}
 .months a{display:inline-block;padding:.2rem 0;min-width:2rem}
+.found{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:.4rem 2.5rem}
+.found li.open{flex-basis:100%}
+button.linkish{background:none;border:0;padding:.2rem 0;font:inherit;color:#7d1a1f;text-decoration:underline;text-transform:none;letter-spacing:normal;cursor:pointer}
+.pagetext{max-width:44rem;margin:.5rem 0 1rem;padding:.2rem 1rem;background:#fff;color:#1a1412;border:1px solid #1a1412;overflow-wrap:anywhere}
+.pagetext mark{background:#ffd22e;color:#1a1412}

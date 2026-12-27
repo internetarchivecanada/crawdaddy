@@ -116,7 +116,7 @@ NAV = [("issues.html", "Issues"), ("topics.html", "Topics"), ("people.html", "Pe
 written = []
 
 
-def page(path, title, body, *, here="", script="", front=False):
+def page(path, title, body, *, here="", script="", front=False, connect=""):
     rel = "../" * path.count("/")
     current = ' aria-current="page"'
     nav = "".join(f'<a href="{rel}{h}"{current if h == here else ""}>{t}</a>' for h, t in NAV)
@@ -129,7 +129,7 @@ def page(path, title, body, *, here="", script="", front=False):
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'; form-action 'self'; base-uri 'none'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; connect-src 'self'{connect}; form-action 'self'; base-uri 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>{E(full)}</title>
 <meta name="description" content="{E(DESC)}">
@@ -303,7 +303,8 @@ def main():
 <label for="q">Words to find in article details and scanned pages</label><span><input id="q" name="q" type="search" autocomplete="off"><button>Search</button></span></form>
 <p id="status" role="status"></p>
 <noscript><p>Search needs JavaScript. The <a href="topics.html">topics</a> and <a href="people.html">people</a> lists work without it.</p></noscript>
-<div id="results"></div>""", here="search.html", script="assets/search.js")
+<div id="results"></div>""", here="search.html", script="assets/search.js",
+         connect=" https://archive.org https://*.archive.org")
 
     held = "".join(f'<li><a href="https://archive.org/details/{i["id"]}">{E(i["label"])}: {E(i["cover"])}</a> '
                    f'({"full issue" if i["kind"] == "issue" else "excerpt"})</li>' for i in items)
@@ -317,7 +318,7 @@ def main():
 <h2>What is missing</h2>
 <p>The articles, topics and search here cover only the items listed above. The Internet Archive also has {reels} issues in its <a href="https://archive.org/details/pub_feature">microfilm collection for Crawdaddy</a>, <a href="issues.html#microfilm">every month from January 1975 to December 1978</a>. Access to them is restricted to readers with print disabilities, so their text is not read or indexed here. They do not appear in archive.org search, which is why an earlier version of this page said none were visible. We found no microfilm issues from 1979 or from before 1975. A second upload of the January 1978 issue is left out. The book <a href="https://archive.org/details/veryseventies00pete"><i>Very Seventies</i></a> gathers writing from the magazine and can be borrowed.</p>
 <h2>How it was made</h2>
-<p>Claude, an AI model, read the machine-read text and page images in December 2026 and listed the articles, topics, people and summaries. It can make mistakes, and machine reading of old type is imperfect, so check the scan. The search uses two machine readings of each page, the Internet Archive's and a second one made for this site. The pages are plain HTML, CSS and JavaScript, generated with Python. The search looks up which words appear on which page; the magazine's text is not copied into this site. Cover images are from the scans; the rights to the magazine stay with their owners.</p></div>""",
+<p>Claude, an AI model, read the machine-read text and page images in December 2026 and listed the articles, topics, people and summaries. It can make mistakes, and machine reading of old type is imperfect, so check the scan. The search uses two machine readings of each page, the Internet Archive's and a second one made for this site. The pages are plain HTML, CSS and JavaScript, generated with Python. The search looks up which words appear on which page; the magazine's text is not stored in this site; "Page text" on a search result fetches that one page from the Internet Archive when you ask for it. Cover images are from the scans; the rights to the magazine stay with their owners.</p></div>""",
          here="about.html")
 
     page("404.html", "Page not found", f'<h1>Page not found</h1><p><a href="{BASE}">Go to the front page</a></p>')
