@@ -224,14 +224,17 @@ def search_data(items):
                  "u": scan_url(i, a["leaf"], a["file"])} for i in items for a in i["articles"]]
     pages = []
     for i in items:
-        # raw/<item>.<file number>.txt
-        for path in sorted((ROOT / "raw").glob(f"{i['id']}.*.txt")):
-            file = int(path.suffixes[-2][1:])
-            parts = re.split(r"=== LEAF (\d+) ===", path.read_text())
-            for leaf, text in zip(parts[1::2], parts[2::2]):
-                words = sorted(set(re.findall(r"[a-z0-9']+", text.lower())))
-                if words:
-                    pages.append([i["label"], int(leaf), scan_url(i, int(leaf), file), " ".join(words)])
+        # raw/ (archive.org's OCR) and raw-ocr/ (ours), each <item>.<file number>.txt; a page has the words of both
+        found = defaultdict(set)
+        for folder in ("raw", "raw-ocr"):
+            for path in (ROOT / folder).glob(f"{i['id']}.*.txt"):
+                file = int(path.suffixes[-2][1:])
+                parts = re.split(r"=== LEAF (\d+) ===", path.read_text())
+                for leaf, text in zip(parts[1::2], parts[2::2]):
+                    found[file, int(leaf)].update(re.findall(r"[a-z0-9']+", text.lower()))
+        for (file, leaf), words in sorted(found.items()):
+            if words:
+                pages.append([i["label"], leaf, scan_url(i, leaf, file), " ".join(sorted(words))])
     return {"articles": articles, "pages": pages}
 
 
@@ -307,7 +310,7 @@ def main():
 <h2>What is missing</h2>
 <p>The articles, topics and search here cover only the items listed above. The Internet Archive also has {reels} issues in its <a href="https://archive.org/details/pub_feature">microfilm collection for Crawdaddy</a>, <a href="issues.html#microfilm">every month from January 1975 to December 1978</a>. Access to them is restricted to readers with print disabilities, so their text is not read or indexed here. They do not appear in archive.org search, which is why an earlier version of this page said none were visible. We found no microfilm issues from 1979 or from before 1975. A second upload of the January 1978 issue is left out. The book <a href="https://archive.org/details/veryseventies00pete"><i>Very Seventies</i></a> gathers writing from the magazine and can be borrowed.</p>
 <h2>How it was made</h2>
-<p>Claude, an AI model, read the machine-read text and page images in December 2026 and listed the articles, topics, people and summaries. It can make mistakes, and machine reading of old type is imperfect, so check the scan. The pages are plain HTML, CSS and JavaScript, generated with Python. The search looks up which words appear on which page; the magazine's text is not copied into this site. Cover images are from the scans; the rights to the magazine stay with their owners.</p></div>""",
+<p>Claude, an AI model, read the machine-read text and page images in December 2026 and listed the articles, topics, people and summaries. It can make mistakes, and machine reading of old type is imperfect, so check the scan. The search uses two machine readings of each page, the Internet Archive's and a second one made for this site. The pages are plain HTML, CSS and JavaScript, generated with Python. The search looks up which words appear on which page; the magazine's text is not copied into this site. Cover images are from the scans; the rights to the magazine stay with their owners.</p></div>""",
          here="about.html")
 
     page("404.html", "Page not found", f'<h1>Page not found</h1><p><a href="{BASE}">Go to the front page</a></p>')

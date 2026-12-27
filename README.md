@@ -16,7 +16,8 @@ of archive.org search, so only their addresses are used (`data/microfilm.json`).
 
 ```sh
 python3 build/harvest.py   # archive.org: page text into raw/, covers
-python3 build/build.py     # data/ + raw/ -> docs/ (the published site)
+python3 build/ocr.py       # macOS only: a second OCR pass over the page images, into raw-ocr/
+python3 build/build.py     # data/ + raw/ + raw-ocr/ -> docs/ (the published site)
 ```
 
 - `data/items.json`: the archive.org items used.
@@ -24,7 +25,7 @@ python3 build/build.py     # data/ + raw/ -> docs/ (the published site)
   by reading the OCR text and page images in December 2026.** They can contain mistakes; correct them here and rebuild.
 - `data/aliases.tsv`: variant spelling of a name, tab, the name to use.
 - `docs/data/search.json`: which words appear on which page. The magazine's text is not copied into this
-  repository (`raw/` is ignored).
+  repository (`raw/` and `raw-ocr/` are ignored).
 
 **Design.** After the 1970s covers: a tall yellow nameplate on dark red, condensed cover lines and a heavy rule.
 Drawn in CSS with fonts on the reader's device; no artwork from the magazine other than the cover scans.
