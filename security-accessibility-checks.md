@@ -1,11 +1,11 @@
 # Security and accessibility checks
 
-**Status: passing.** All three checks passed on 2026-12-26 at commit `2e91994c42`. Nothing is open. Advisory items below are optional.
+**Status: passing.** All three checks passed on 2026-12-26 at commit `1bec210af7`. Nothing is open. Advisory items below are optional.
 
 | | |
 |---|---|
 | Explorer | https://github.com/internetarchivecanada/crawdaddy |
-| Commit | `2e91994c42` on `explorer-checks` |
+| Commit | `1bec210af7` on `explorer-checks` |
 | Date | 2026-12-26 |
 | Pages checked | `docs/`, `docs/issues.html`, `docs/topics.html`, `docs/people.html`, `docs/writers.html`, `docs/search.html?q=the+who`, `docs/about.html`, `docs/issues/crawdaddy-1976-07-dn-lg-ia.html`, `docs/issues/john-lennon-interview-crawdaddy-1974-03.html`, `docs/topics/reggae.html`, `docs/404.html` |
 | Served from | repository root, served locally |
@@ -26,7 +26,7 @@
 
 ## Standards met
 
-Checked December 26, 2026 at commit `2e91994c42`, on the pages listed above:
+Checked December 26, 2026 at commit `1bec210af7`, on the pages listed above:
 
 - **WCAG 2.2 Level AA**: every Level A and AA success criterion, by automated tests and a manual review of each criterion (checklists under each check below).
 - **WCAG 2.1 Level AA** and **WCAG 2.0 Level AA**, which WCAG 2.2 includes. 4.1.1 Parsing, dropped from 2.2 but still in 2.0 and 2.1, is covered by the code validity check (no HTML parse errors, no duplicate ids).
@@ -161,4 +161,4 @@ Optional. These items never block a pass.
 |---|---|---|---|---|---|
 | `S-83ea71` | security | No x-content-type-options header | `https://internetarchivecanada.github.io/crawdaddy/` | A02:2025 · ASVS V3 | Set it; it stops browsers guessing content types. It has no <meta> form, so on a host that cannot set headers (GitHub Pages) it stays open; the explorer's owners decide whether that matters enough to change host. |
 
-<!-- explorer-checks:state {"passing": true, "date": "2026-12-26", "commit": "2e91994c4225aee1cecb16e888cabdafa834fc8c", "open": [], "titles": {}} -->
+<!-- explorer-checks:state {"passing": true, "date": "2026-12-26", "commit": "1bec210af7c1b83871a235acdc2533e4b138e292", "open": [], "titles": {}} -->
